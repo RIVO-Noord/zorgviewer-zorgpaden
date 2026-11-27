@@ -1,0 +1,271 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "pancreas-observaties",
+  "url": "http://rivo-noord.nl/fhir/ConceptMap/pancreas-observaties",
+  "version": "0.1.0",
+  "name": "PancreasObservationsTerminologyMap",
+  "title": "Terminologiemapping pancreasobservaties",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptmapping van lokale observatiecodes naar LOINC, SNOMED CT en ICD-10-NL. Inexacte mappings en mappings die een andere FHIR-resource vertegenwoordigen zijn expliciet gemarkeerd; niet-gemapte begrippen staan in terminology-mapping.md.",
+  "sourceCanonical": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes|0.1.0",
+  "group": [
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://loinc.org",
+      "element": [
+        {
+          "code": "who-performance-status",
+          "display": "WHO-performance status",
+          "target": [
+            {
+              "code": "89247-1",
+              "display": "ECOG Performance Status score",
+              "equivalence": "equivalent",
+              "comment": "Bron beschrijft WHO-scores 0-4; klinische bevestiging dat deze lokale scoredefinitie gelijk is aan ECOG blijft vereist."
+            }
+          ]
+        },
+        {
+          "code": "ca-19-9",
+          "display": "CA 19-9",
+          "target": [
+            {
+              "code": "109070-3",
+              "display": "Cancer Ag 19-9 [Measurement] in Serum or Plasma",
+              "equivalence": "equivalent",
+              "comment": "LOINC-zoekresultaat; de bron noemt CA 19-9 in serum maar specificeert geen assay."
+            }
+          ]
+        },
+        {
+          "code": "cea",
+          "display": "CEA",
+          "target": [
+            {
+              "code": "110108-8",
+              "display": "Carcinoembryonic Ag [Measurement] in Serum or Plasma",
+              "equivalence": "equivalent",
+              "comment": "LOINC-zoekresultaat; de bron noemt CEA in serum maar specificeert geen assay."
+            }
+          ]
+        },
+        {
+          "code": "igg4",
+          "display": "IgG4",
+          "target": [
+            {
+              "code": "2469-5",
+              "display": "IgG subclass 4 [Mass/volume] in Serum",
+              "equivalence": "inexact",
+              "comment": "LOINC-code specificeert serum en massaconcentratie; de bron specificeert specimen en meeteigenschap niet."
+            }
+          ]
+        },
+        {
+          "code": "bilirubin",
+          "display": "Bilirubine",
+          "target": [
+            {
+              "code": "14631-6",
+              "display": "Bilirubin.total [Moles/volume] in Serum or Plasma",
+              "equivalence": "inexact",
+              "comment": "De bron noemt eenheden in µmol/L maar specificeert niet expliciet totaal versus direct bilirubine."
+            }
+          ]
+        },
+        {
+          "code": "height",
+          "display": "Lengte",
+          "target": [
+            {
+              "code": "8302-2",
+              "display": "Body height",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "body-weight",
+          "display": "Lichaamsgewicht",
+          "target": [
+            {
+              "code": "29463-7",
+              "display": "Body weight",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "tobacco-use",
+          "display": "Tabaksgebruik",
+          "target": [
+            {
+              "code": "72166-2",
+              "display": "Tobacco smoking status",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "alcohol-use",
+          "display": "Alcoholgebruik",
+          "target": [
+            {
+              "code": "112318-1",
+              "display": "Alcohol use status",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "drug-use",
+          "display": "Drugsgebruik",
+          "target": [
+            {
+              "code": "112064-1",
+              "display": "Drug use status [Interpretation]",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "primary-tumor-location",
+          "display": "Locatie primaire tumor",
+          "target": [
+            {
+              "code": "21855-2",
+              "display": "Primary site Cancer",
+              "equivalence": "inexact",
+              "comment": "LOINC-code is een oncologische primaire-sitecode; de bron bedoelt de radiologisch beschreven tumorlocatie."
+            }
+          ]
+        },
+        {
+          "code": "primary-tumor-size",
+          "display": "Grootte primaire tumor",
+          "target": [
+            {
+              "code": "33728-7",
+              "display": "Size.maximum dimension in Tumor",
+              "equivalence": "equivalent",
+              "comment": "De bron vraagt de grootste tumordoorsnede in een willekeurig vlak."
+            }
+          ]
+        },
+        {
+          "code": "lymph-node-involvement",
+          "display": "Lymfklierbetrokkenheid",
+          "target": [
+            {
+              "code": "76397-9",
+              "display": "Lymph node involvement",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "distant-metastases",
+          "display": "Afstandsmetastasen",
+          "target": [
+            {
+              "code": "21907-1",
+              "display": "Distant metastases.clinical [Class] Cancer",
+              "equivalence": "inexact",
+              "comment": "LOINC-code beschrijft klinische metastaseclassificatie; de bron noemt radiologische beoordeling en locatie."
+            }
+          ]
+        },
+        {
+          "code": "radiological-tnm-classification",
+          "display": "Radiologische TNM-classificatie",
+          "target": [
+            {
+              "code": "75620-5",
+              "display": "TNM clinical staging before treatment panel Cancer",
+              "equivalence": "inexact",
+              "comment": "LOINC-code is een klinische TNM-panel vóór behandeling en is niet expliciet radiologie-specifiek."
+            }
+          ]
+        },
+        {
+          "code": "pathology-diagnosis",
+          "display": "Pathologische diagnose",
+          "target": [
+            {
+              "code": "34574-4",
+              "display": "Pathology report final diagnosis",
+              "equivalence": "relatedto",
+              "comment": "Deze LOINC-code past doorgaans bij DiagnosticReport.code, niet bij Observation.code; modelleer de pathologieconclusie met het passende FHIR-resource-element."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "jaundice",
+          "display": "Icterus",
+          "target": [
+            {
+              "code": "18165001",
+              "display": "Jaundice (finding)",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 11345; opgehaald op 2026-11-27."
+            }
+          ]
+        },
+        {
+          "code": "weight-loss",
+          "display": "Gewichtsverlies",
+          "target": [
+            {
+              "code": "267024001",
+              "display": "Abnormal weight loss (finding)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 11553; het doelconcept specificeert abnormaal gewichtsverlies, wat de bron niet expliciet kwalificeert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://hl7.org/fhir/sid/icd-10-nl",
+      "element": [
+        {
+          "code": "jaundice",
+          "display": "Icterus",
+          "target": [
+            {
+              "code": "R17.0",
+              "display": "Hyperbilirubinemie met vermelde geelzucht, niet elders geclassificeerd",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 11345; ICD-10-code is specifieker dan alleen icterus."
+            }
+          ]
+        },
+        {
+          "code": "weight-loss",
+          "display": "Gewichtsverlies",
+          "target": [
+            {
+              "code": "R63.4",
+              "display": "Abnormaal gewichtsverlies",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 11553; de code specificeert abnormaal gewichtsverlies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

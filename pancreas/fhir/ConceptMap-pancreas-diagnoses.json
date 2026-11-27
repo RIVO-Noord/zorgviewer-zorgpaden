@@ -1,0 +1,198 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "pancreas-diagnoses",
+  "url": "http://rivo-noord.nl/fhir/ConceptMap/pancreas-diagnoses",
+  "version": "0.1.0",
+  "name": "PancreasDiagnosesTerminologyMap",
+  "title": "Terminologiemapping pancreasdiagnoses en ziekteclassificaties",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptmapping van lokale diagnose- en ziekteclassificatiecodes naar SNOMED CT en ICD-10-NL. Exacte mappings en bredere, informatieverliesgevende mappings zijn onderscheiden; niet-gemapte begrippen zijn beschreven in terminology-mapping.md.",
+  "sourceCanonical": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-diagnosis-codes|0.1.0",
+  "group": [
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-diagnosis-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "pancreatic-carcinoma",
+          "display": "Pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 85890; opgehaald op 2026-11-27."
+            }
+          ]
+        },
+        {
+          "code": "pancreatic-cyst",
+          "display": "Pancreascyste",
+          "target": [
+            {
+              "code": "31258000",
+              "display": "Cyst of pancreas (disorder)",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 6383; opgehaald op 2026-11-27."
+            }
+          ]
+        },
+        {
+          "code": "resectable-pancreatic-carcinoma",
+          "display": "Resectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "wider",
+              "comment": "Alleen de onderliggende primaire maligniteit wordt weergegeven; resectabiliteit ontbreekt in het doelconcept."
+            }
+          ]
+        },
+        {
+          "code": "borderline-resectable-pancreatic-carcinoma",
+          "display": "Borderline resectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "wider",
+              "comment": "Alleen de onderliggende primaire maligniteit wordt weergegeven; borderline-resectabiliteit ontbreekt in het doelconcept."
+            }
+          ]
+        },
+        {
+          "code": "locally-advanced-pancreatic-carcinoma",
+          "display": "Lokaal gevorderd pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "wider",
+              "comment": "Alleen de onderliggende primaire maligniteit wordt weergegeven; uitbreiding/stadium ontbreekt in het doelconcept."
+            }
+          ]
+        },
+        {
+          "code": "unresectable-pancreatic-carcinoma",
+          "display": "Irresectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "wider",
+              "comment": "Alleen de onderliggende primaire maligniteit wordt weergegeven; irresectabiliteit ontbreekt in het doelconcept."
+            }
+          ]
+        },
+        {
+          "code": "metastatic-pancreatic-carcinoma",
+          "display": "Gemetastaseerd pancreascarcinoom",
+          "target": [
+            {
+              "code": "372003004",
+              "display": "Primary malignant neoplasm of pancreas (disorder)",
+              "equivalence": "wider",
+              "comment": "Alleen de primaire maligniteit wordt weergegeven; metastasen en hun locatie ontbreken in het doelconcept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-diagnosis-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://hl7.org/fhir/sid/icd-10-nl",
+      "element": [
+        {
+          "code": "pancreatic-carcinoma",
+          "display": "Pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 85890; ICD-10-afleiding is actief in de API."
+            }
+          ]
+        },
+        {
+          "code": "pancreatic-cyst",
+          "display": "Pancreascyste",
+          "target": [
+            {
+              "code": "K86.2",
+              "display": "Cyste van pancreas",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex diagnosethesaurus conceptId 6383; actuele ICD-10-afleiding is actief en geautoriseerd in de API."
+            }
+          ]
+        },
+        {
+          "code": "resectable-pancreatic-carcinoma",
+          "display": "Resectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "wider",
+              "comment": "De ICD-10-code geeft de primaire maligniteit weer, niet de resectabiliteit."
+            }
+          ]
+        },
+        {
+          "code": "borderline-resectable-pancreatic-carcinoma",
+          "display": "Borderline resectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "wider",
+              "comment": "De ICD-10-code geeft de primaire maligniteit weer, niet de borderline-resectabiliteit."
+            }
+          ]
+        },
+        {
+          "code": "locally-advanced-pancreatic-carcinoma",
+          "display": "Lokaal gevorderd pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "wider",
+              "comment": "De ICD-10-code geeft de primaire maligniteit weer, niet de lokale uitbreiding."
+            }
+          ]
+        },
+        {
+          "code": "unresectable-pancreatic-carcinoma",
+          "display": "Irresectabel pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "wider",
+              "comment": "De ICD-10-code geeft de primaire maligniteit weer, niet de irresectabiliteit."
+            }
+          ]
+        },
+        {
+          "code": "metastatic-pancreatic-carcinoma",
+          "display": "Gemetastaseerd pancreascarcinoom",
+          "target": [
+            {
+              "code": "C25.9",
+              "display": "Maligne neoplasma van pancreas, niet gespecificeerd",
+              "equivalence": "wider",
+              "comment": "Alleen de primaire maligniteit wordt weergegeven; codeer metastasen apart op basis van de vastgestelde locatie."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

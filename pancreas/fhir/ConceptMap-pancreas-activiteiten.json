@@ -1,0 +1,150 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "pancreas-activiteiten",
+  "url": "http://rivo-noord.nl/fhir/ConceptMap/pancreas-activiteiten",
+  "version": "0.1.0",
+  "name": "PancreasActivitiesTerminologyMap",
+  "title": "Terminologiemapping pancreasactiviteiten",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptmapping van lokale activiteitcodes naar SNOMED CT en NZa Zorgactiviteiten. Een procedurecode die slechts een component van een samengestelde activiteit weergeeft, is als smaller of breder gemarkeerd en is geen volledige vervanging.",
+  "sourceCanonical": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes|0.1.0",
+  "group": [
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "pancreas-staging-imaging",
+          "display": "Pancreas-stadiëringsbeeldvorming",
+          "target": [
+            {
+              "code": "169069000",
+              "display": "Computed tomography of chest (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75859; één component van de bronactiviteit."
+            },
+            {
+              "code": "97531000146100",
+              "display": "Computerized tomography of abdomen with intravenous contrast (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75913; één component van de bronactiviteit."
+            },
+            {
+              "code": "98671000146101",
+              "display": "Magnetic resonance imaging of upper abdomen with contrast (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75994; één component van de bronactiviteit."
+            }
+          ]
+        },
+        {
+          "code": "eus-fnb",
+          "display": "EUS met FNB",
+          "target": [
+            {
+              "code": "240221000146100",
+              "display": "Fine needle biopsy of pancreas using endoscopic ultrasonography guidance (procedure)",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex verrichtingenthesaurus conceptId 74292; SNOMED FSN beschrijft FNB onder EUS."
+            }
+          ]
+        },
+        {
+          "code": "ercp",
+          "display": "ERCP",
+          "target": [
+            {
+              "code": "712470002",
+              "display": "Endoscopic retrograde cholangiopancreatography using fluoroscopic guidance with contrast (procedure)",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex verrichtingenthesaurus conceptId 69361."
+            }
+          ]
+        },
+        {
+          "code": "systemic-response-assessment",
+          "display": "Responsbeoordeling tijdens systeemtherapie",
+          "target": [
+            {
+              "code": "135721000146100",
+              "display": "Positron emission tomography from top of head to groin using F18-FDG (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 76299; PET is slechts één conditionele component van de samengestelde responsbeoordeling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+      "sourceVersion": "0.1.0",
+      "target": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+      "element": [
+        {
+          "code": "pancreas-staging-imaging",
+          "display": "Pancreas-stadiëringsbeeldvorming",
+          "target": [
+            {
+              "code": "085042",
+              "display": "CT onderzoek van de thorax, het hart en grote vaten inclusief inbrengen contrastmiddel.",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75859; één component van de bronactiviteit. API markeert de afleiding actief."
+            },
+            {
+              "code": "087042",
+              "display": "CT onderzoek van het abdomen, retroperitoneum, inclusief inbegrepen orale en/of rectale contraststof, met of onder toediening van een intraveneus contrastmiddel.",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75913; één component van de bronactiviteit. API markeert de afleiding actief."
+            },
+            {
+              "code": "087097",
+              "display": "MRI abdomen (excl. rectum, zie 087096).",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 75994; één component van de bronactiviteit. API markeert de afleiding actief."
+            }
+          ]
+        },
+        {
+          "code": "eus-fnb",
+          "display": "EUS met FNB",
+          "target": [
+            {
+              "code": "034388",
+              "display": "Endo-echografie ter beoordeling bovenbuikorganen, inclusief eventuele biopten.",
+              "equivalence": "wider",
+              "comment": "DHD T-Rex conceptId 74292; ZA-code dekt EUS met eventuele biopsie, maar specificeert FNB niet. API markeert de afleiding actief."
+            }
+          ]
+        },
+        {
+          "code": "ercp",
+          "display": "ERCP",
+          "target": [
+            {
+              "code": "034694",
+              "display": "Endoscopische retrograde cholangiopancreaticografie (ERCP) (zie 034698 voor ERCP met cholangioscopie).",
+              "equivalence": "equivalent",
+              "comment": "DHD T-Rex verrichtingenthesaurus conceptId 69361; API markeert de afleiding actief."
+            }
+          ]
+        },
+        {
+          "code": "systemic-response-assessment",
+          "display": "Responsbeoordeling tijdens systeemtherapie",
+          "target": [
+            {
+              "code": "120501",
+              "display": "PET WB (whole body), oncologie.",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 76299; PET is slechts één conditionele component van de samengestelde responsbeoordeling. API markeert de afleiding actief."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
