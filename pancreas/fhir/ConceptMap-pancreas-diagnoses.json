@@ -207,6 +207,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie."
             }
           ]
         },
@@ -237,6 +255,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
             }
           ]
         },
@@ -255,6 +291,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
             }
           ]
         },
@@ -273,6 +327,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
             }
           ]
         },
@@ -291,6 +363,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
             }
           ]
         },
@@ -309,6 +399,24 @@
               "display": "Maligne neoplasma van pancreas",
               "equivalence": "wider",
               "comment": "DHD T-Rex ICD-10-boom conceptId 99857; directe categorie boven C25.9, geraadpleegd op 2026-11-27. Specificatie en eventuele ziekteclassificatie ontbreken in de doelcode."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36312; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.1",
+              "display": "Maligne neoplasma van corpus van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36310; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
+            },
+            {
+              "code": "C25.2",
+              "display": "Maligne neoplasma van cauda van pancreas",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie. De code geeft de lokale resectabiliteits- of stadiumclassificatie niet weer."
             }
           ]
         }

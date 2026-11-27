@@ -36,7 +36,19 @@ De [diagnose-ConceptMap](ConceptMap-pancreas-diagnoses.json) bevat aanvullend:
 - Voor pancreascarcinoom: SNOMED CT `1651000119109` (primair adenocarcinoom van pancreas) is specifieker. De directe DHD-kinderen voor pancreaslichaam `93715005`, staart `94082003`, kop `372119009`, ductus `93939009` en eilandjes van Langerhans `93843007` zijn `inexact` ten opzichte van de lokale carcinoomcode: zij specificeren een primaire maligniteit op die locatie, niet noodzakelijk een carcinoom. Een DHD-kindrelatie met de bredere primaire maligniteit bewijst niet zelfstandig dat de doelcode een subtype van de lokale carcinoomcode is.
 - Voor pancreascyste: SNOMED CT `3855007` (aandoening van pancreas) is breder en `204808002` (congenitale pancreascyste) specifieker. De bron stelt geen congenitale oorzaak vast.
 
-Deze relaties zijn op 2026-11-27 getoetst aan de DHD SNOMED-boom en conceptdetails; `C25` is getoetst aan de DHD ICD-10-boom. De specifieke codes vereisen aanvullende gegevens en klinische review; ze zijn geen vervanging van de lokale code. De locatiecodes `C25.0`–`C25.4` zijn broers van `C25.9` in de ICD-10-boom, geen directe kinderen daarvan, en daarom niet als directe kinderen toegevoegd. Descendants van de algemene maligniteit zijn niet automatisch gemapt naar afzonderlijke resectabiliteits- of stadiumklassen: hun onderlinge relatie is niet vastgesteld.
+Deze relaties zijn op 2026-11-27 getoetst aan de DHD SNOMED-boom en conceptdetails; `C25` is getoetst aan de DHD ICD-10-boom. De specifieke codes vereisen aanvullende gegevens en klinische review; ze zijn geen vervanging van de lokale code. SNOMED-kinderen van de algemene maligniteit zijn niet automatisch gemapt naar afzonderlijke resectabiliteits- of stadiumklassen: hun onderlinge relatie is niet vastgesteld.
+
+### ICD-10-locatiecodes
+
+Op verzoek zijn voor pancreascarcinoom en de vijf ziekteclassificaties de volgende ICD-10-NL-codes als `inexact` toegevoegd:
+
+| Code | Omschrijving | DHD-concept |
+| --- | --- | --- |
+| `C25.0` | Maligne neoplasma van pancreaskop | `36312` |
+| `C25.1` | Maligne neoplasma van corpus van pancreas | `36310` |
+| `C25.2` | Maligne neoplasma van cauda van pancreas | `36311` |
+
+Dit zijn directe kinderen van `C25`, maar broers van `C25.9`, niet kinderen daarvan. DHD geeft ze als actieve ICD-10-afleidingen van de betreffende locatie-specifieke SNOMED-concepten. De lokale codes stellen de locatie niet vast en de ICD-10-codes specificeren geen histologie of resectabiliteits-/stadiumclassificatie. Kies een locatiecode alleen als die locatie afzonderlijk is vastgesteld; behoud eventuele classificatie apart. Deze kandidaatmappings vereisen klinische en terminologische review.
 
 ## Relevante observaties
 
