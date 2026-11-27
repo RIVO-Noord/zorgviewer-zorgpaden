@@ -1,0 +1,53 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-diagnoses",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnoses",
+  "version": "0.1.0",
+  "name": "PancreasDiagnoses",
+  "title": "Diagnoses en ziekteclassificaties uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Concept-ValueSet met lokale codes voor diagnoses en ziekteclassificaties die in het zorgpad worden genoemd. De classificaties zijn bronconcepten en geen gevalideerde standaardterminologie.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-diagnosis-codes",
+        "version": "0.1.0",
+        "concept": [
+          {
+            "code": "suspected-pancreatic-carcinoma"
+          },
+          {
+            "code": "suspected-periampullary-process"
+          },
+          {
+            "code": "pancreatic-carcinoma"
+          },
+          {
+            "code": "periampullary-process"
+          },
+          {
+            "code": "pancreatic-cyst"
+          },
+          {
+            "code": "resectable-pancreatic-carcinoma"
+          },
+          {
+            "code": "borderline-resectable-pancreatic-carcinoma"
+          },
+          {
+            "code": "locally-advanced-pancreatic-carcinoma"
+          },
+          {
+            "code": "unresectable-pancreatic-carcinoma"
+          },
+          {
+            "code": "metastatic-pancreatic-carcinoma"
+          }
+        ]
+      }
+    ]
+  }
+}

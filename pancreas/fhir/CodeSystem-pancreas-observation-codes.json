@@ -1,0 +1,127 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "pancreas-observation-codes",
+  "url": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes",
+  "version": "0.1.0",
+  "name": "PancreasObservationCodes",
+  "title": "Lokale conceptcodes voor relevante observaties uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Lokale, conceptuele codes voor sociale anamnese, meetgegevens en bevindingen die expliciet in het regionale pancreaszorgpad versie 0.99 CONCEPT worden genoemd. Dit zijn Observation.code-concepten, geen patiëntgebonden observaties, waarden, eenheden of standaardcoderingen.",
+  "caseSensitive": false,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "who-performance-status",
+      "display": "WHO-performance status",
+      "definition": "WHO-performance status zoals benoemd in het zorgpad; de score zelf is een afzonderlijke resultaatwaarde."
+    },
+    {
+      "code": "ca-19-9",
+      "display": "CA 19-9",
+      "definition": "CA 19-9-tumormarker zoals benoemd in het zorgpad; methode, specimen en resultaat vallen buiten deze code."
+    },
+    {
+      "code": "cea",
+      "display": "CEA",
+      "definition": "CEA-tumormarker zoals benoemd in het zorgpad; methode, specimen en resultaat vallen buiten deze code."
+    },
+    {
+      "code": "igg4",
+      "display": "IgG4",
+      "definition": "IgG4-laboratoriumonderzoek zoals benoemd in het zorgpad; methode, specimen en resultaat vallen buiten deze code."
+    },
+    {
+      "code": "bilirubin",
+      "display": "Bilirubine",
+      "definition": "Bilirubine zoals benoemd in het zorgpad; specimen, eenheid, referentiegebied en resultaat vallen buiten deze code."
+    },
+    {
+      "code": "height",
+      "display": "Lengte",
+      "definition": "Lengte zoals genoemd bij lichamelijk onderzoek in het zorgpad."
+    },
+    {
+      "code": "body-weight",
+      "display": "Lichaamsgewicht",
+      "definition": "Gewicht zoals genoemd bij lichamelijk onderzoek en follow-up in het zorgpad."
+    },
+    {
+      "code": "weight-loss",
+      "display": "Gewichtsverlies",
+      "definition": "Gewichtsverlies zoals genoemd in de anamnese van het zorgpad."
+    },
+    {
+      "code": "jaundice",
+      "display": "Icterus",
+      "definition": "Icterus zoals genoemd in de anamnese van het zorgpad."
+    },
+    {
+      "code": "tobacco-use",
+      "display": "Tabaksgebruik",
+      "definition": "Roken zoals genoemd onder intoxicaties in de anamnese; gebruiksstatus en omvang zijn afzonderlijke resultaatgegevens."
+    },
+    {
+      "code": "alcohol-use",
+      "display": "Alcoholgebruik",
+      "definition": "Alcoholgebruik zoals genoemd onder intoxicaties in de anamnese; gebruiksstatus en omvang zijn afzonderlijke resultaatgegevens."
+    },
+    {
+      "code": "drug-use",
+      "display": "Drugsgebruik",
+      "definition": "Drugsgebruik zoals genoemd onder intoxicaties in de anamnese; middel, gebruiksstatus en omvang zijn afzonderlijke resultaatgegevens."
+    },
+    {
+      "code": "primary-tumor-location",
+      "display": "Locatie primaire tumor",
+      "definition": "Radiologische bevinding over de locatie van de tumor zoals gespecificeerd in de checklist van Appendix 4."
+    },
+    {
+      "code": "primary-tumor-size",
+      "display": "Grootte primaire tumor",
+      "definition": "Radiologische bevinding over de grootste tumordoorsnede zoals gespecificeerd in de checklist van Appendix 4."
+    },
+    {
+      "code": "vascular-involvement",
+      "display": "Vaatbetrokkenheid door tumor",
+      "definition": "Radiologische beoordeling van betrokkenheid van arteriële en portoveneuze structuren zoals beschreven in het zorgpad."
+    },
+    {
+      "code": "lymph-node-involvement",
+      "display": "Lymfklierbetrokkenheid",
+      "definition": "Radiologische bevinding over regionale of niet-regionale lymfklieren zoals gespecificeerd in Appendix 4."
+    },
+    {
+      "code": "distant-metastases",
+      "display": "Afstandsmetastasen",
+      "definition": "Beoordeling van afstandsmetastasen en eventuele locatie zoals beschreven in het zorgpad."
+    },
+    {
+      "code": "radiological-tnm-classification",
+      "display": "Radiologische TNM-classificatie",
+      "definition": "Radiologische TNM-classificatie zoals genoemd in Appendix 4; classificatie-editie valt buiten deze code."
+    },
+    {
+      "code": "recist-response",
+      "display": "Respons volgens RECIST",
+      "definition": "Responsclassificatie volgens RECIST zoals genoemd in het zorgpad; criteria- en versieconformance zijn niet in deze code vastgelegd."
+    },
+    {
+      "code": "pancreatic-duct-diameter",
+      "display": "Diameter ductus pancreaticus",
+      "definition": "Radiologische meting van de ductus pancreaticus zoals genoemd in Appendix 4."
+    },
+    {
+      "code": "common-bile-duct-diameter",
+      "display": "Diameter ductus choledochus",
+      "definition": "Radiologische meting van de ductus choledochus zoals genoemd in Appendix 4."
+    },
+    {
+      "code": "pathology-diagnosis",
+      "display": "Pathologische diagnose",
+      "definition": "Datum en conclusie van pathologisch onderzoek zoals gevraagd in het zorgpad; waar passend kan dit als onderdeel van een DiagnosticReport worden vastgelegd."
+    }
+  ]
+}

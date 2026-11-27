@@ -1,0 +1,67 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "pancreas-diagnosis-codes",
+  "url": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-diagnosis-codes",
+  "version": "0.1.0",
+  "name": "PancreasDiagnosisCodes",
+  "title": "Lokale diagnose- en ziekteclassificatieconcepten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Lokale, conceptuele codes voor diagnoses en ziekteclassificaties die expliciet in het regionale pancreaszorgpad versie 0.99 CONCEPT voorkomen. Dit is geen SNOMED CT- of andere standaardcodering; diagnosezekerheid moet apart worden vastgelegd.",
+  "caseSensitive": false,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "suspected-pancreatic-carcinoma",
+      "display": "Verdenking pancreascarcinoom",
+      "definition": "Verdenking op pancreascarcinoom zoals beschreven in het zorgpad."
+    },
+    {
+      "code": "suspected-periampullary-process",
+      "display": "Verdenking periampullair proces",
+      "definition": "Verdenking op een periampullair proces zoals beschreven in het zorgpad."
+    },
+    {
+      "code": "pancreatic-carcinoma",
+      "display": "Pancreascarcinoom",
+      "definition": "Pancreascarcinoom zoals benoemd in het zorgpad; deze code legt op zichzelf geen histologische bevestiging vast."
+    },
+    {
+      "code": "periampullary-process",
+      "display": "Periampullair proces",
+      "definition": "Periampullair proces zoals benoemd in het zorgpad; de precieze etiologie kan verschillen."
+    },
+    {
+      "code": "pancreatic-cyst",
+      "display": "Pancreascyste",
+      "definition": "Pancreascyste zoals benoemd in de indicaties voor beeldvorming."
+    },
+    {
+      "code": "resectable-pancreatic-carcinoma",
+      "display": "Resectabel pancreascarcinoom",
+      "definition": "Resectabiliteitsclassificatie voor pancreascarcinoom zoals gebruikt in het zorgpad."
+    },
+    {
+      "code": "borderline-resectable-pancreatic-carcinoma",
+      "display": "Borderline resectabel pancreascarcinoom",
+      "definition": "Resectabiliteitsclassificatie voor pancreascarcinoom zoals gebruikt in het zorgpad."
+    },
+    {
+      "code": "locally-advanced-pancreatic-carcinoma",
+      "display": "Lokaal gevorderd pancreascarcinoom",
+      "definition": "Ziekteclassificatie voor pancreascarcinoom zoals gebruikt in het zorgpad."
+    },
+    {
+      "code": "unresectable-pancreatic-carcinoma",
+      "display": "Irresectabel pancreascarcinoom",
+      "definition": "Ziekteclassificatie voor pancreascarcinoom zoals gebruikt in het zorgpad."
+    },
+    {
+      "code": "metastatic-pancreatic-carcinoma",
+      "display": "Gemetastaseerd pancreascarcinoom",
+      "definition": "Ziekteclassificatie voor pancreascarcinoom zoals gebruikt in het zorgpad."
+    }
+  ]
+}

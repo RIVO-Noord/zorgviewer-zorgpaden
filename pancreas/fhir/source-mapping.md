@@ -19,6 +19,8 @@
 | Hoofdstukken 9 en 10 | `PlanDefinition/pancreas-nazorg-en-symptoomzorg`, aanbevelingen `pancreas-postoperatieve-followup` en `pancreas-symptoomzorg`, met twee Task ActivityDefinitions | Schema's en uitzonderingen blijven beschrijvend totdat klinische verschillen zijn afgestemd. |
 | Hoofdstuk 11 | `PlanDefinition/pancreas-coordinatie-van-zorg`, aanbeveling `pancreas-zorgoverdracht` en ActivityDefinition `pancreas-care-transition` | Geen patiëntspecifieke verantwoordelijken, ontvangers of lokale workflow-instellingen. |
 | Hoofdstukken 1-11 | `CodeSystem/pancreas-care-activity-codes` plus diagnostische, biliaire en behandeling/nazorg-`ValueSet`-resources | Lokale bronconceptcodes voor de `ActivityDefinition.code`-elementen; niet gemapt naar standaardterminologie. |
+| Hoofdstukken 1, 2, 6 en Appendix 4 | `CodeSystem/pancreas-diagnosis-codes` en `ValueSet/pancreas-diagnoses` | Lokale codes voor verdenking op pancreascarcinoom/periampullair proces, pancreascarcinoom, pancreascyste en de in de bron genoemde resectabiliteits-/ziekteclassificaties. Deze classificaties zijn niet gevalideerd als standaarddiagnoseterminologie. |
+| Hoofdstukken 1, 2, 5, 6, 8 en Appendix 4 | `CodeSystem/pancreas-observation-codes` en `ValueSet/pancreas-relevante-observaties` | Lokale `Observation.code`-concepten voor WHO-performance status, CA 19-9, CEA, IgG4, bilirubine, lengte/gewicht, icterus/gewichtsverlies, tabaks-/alcohol-/drugsgebruik en expliciet genoemde radiologische/pathologische bevindingen. Geen patiëntwaarden, eenheden, referentiegebieden of uitvoerbare meetregels. |
 | Appendix 1 | `Questionnaire/ercp-eus-verwijzing` | Conceptformulier met de aangeleverde verwijsvragen en antwoordopties. Dit is geen QuestionnaireResponse. |
 | Appendix 2-3 | Niet gemodelleerd | Namen, directe contactgegevens en personeelslijsten zijn niet in herbruikbare computable artifacts overgenomen. |
 | Appendix 4 | Gedeeltelijk genoemd bij diagnostiek | Checklist is niet als gecodeerde questionnaire of computable data requirements gemodelleerd; terminologie en datamodel vereisen review. |
@@ -26,7 +28,7 @@
 
 ## Grenzen van de gegenereerde artifacts
 
-De CPGRecommendationDefinition- en ActivityDefinition-resources zijn draft concepttemplates. Ze hebben geen computable applicability-conditions, data requirements of complete patiëntcontext; pas ze niet toe op patiënten en gebruik ze niet voor automatische orders. De ActivityDefinition.code-codes zijn lokale, brongebonden begrippen uit een nieuwe draft CodeSystem. De ValueSets groeperen die codes; dit zijn geen SNOMED CT-, LOINC- of andere standaardcodes.
+De CPGRecommendationDefinition- en ActivityDefinition-resources zijn draft concepttemplates. Ze hebben geen computable applicability-conditions, data requirements of complete patiëntcontext; pas ze niet toe op patiënten en gebruik ze niet voor automatische orders. Activiteiten-, diagnose- en observatiecodes zijn lokale, brongebonden begrippen uit afzonderlijke draft CodeSystems. De diagnose-ValueSet bevat mede ziekteclassificaties; de observatie-ValueSet beschrijft alleen concepten voor `Observation.code` en bevat geen meetresultaten. Deze codes zijn niet gemapt naar SNOMED CT, LOINC of andere standaardterminologie.
 
 Er zijn bewust geen externe ConceptMaps, Library/CQL, medicatieorders of patiëntgebonden Requests aangemaakt. Voor standaardterminologie is een terminologische review nodig; voeg mappings pas toe als de betekenis en equivalentie zijn bevestigd. De StrategyDefinition-acties verwijzen naar de geselecteerde recommendations; overige bronpassages blijven narratieve acties totdat de klinische decompositie is beoordeeld.
 
@@ -38,8 +40,9 @@ Er zijn bewust geen externe ConceptMaps, Library/CQL, medicatieorders of patiën
 4. **Resectabiliteit:** de criteria in hoofdstuk 6 en de radiologische meet-/rapportagegrenzen in Appendix 4 zijn niet zonder klinische en radiologische validatie tot één beslisregel te reduceren.
 5. **Status van aanbevelingen:** onderscheiden tussen vastgestelde regionale afspraak, voorkeur, overweging, streefnorm, wens en conceptnotitie voordat aanbevelingen naar computable logic gaan.
 6. **Klinische terminologie:** CA 19-9/CA19.9, WHO-status, vaatbetrokkenheid, LAPC-subtypen, medicatieregimes, procedures en beeldvormingsmodaliteiten hebben terminologische/datamapping-review nodig voor eventuele uitvoerbare artifacts.
-7. **Verwijsformulier:** controleer de antwoordopties en inform consent-velden van Appendix 1 tegen het huidige lokale formulier en privacy-/verwijsbeleid. De vragenlijst is alleen een formulierdefinitie.
-8. **Workflow en eigenaarschap:** controleer of centra, hoofdbehandelaarschap, rolverdeling, contactroutes, Vecozo/XDS en MDO-planning nog actueel zijn. Deze lokale afspraken zijn niet als universele klinische regels behandeld.
+7. **Diagnose- en observatiecodes:** beoordeel de lokale codes en bepaal of en hoe ze naar SNOMED CT, LOINC of andere toepasselijke terminologie gemapt kunnen worden. Controleer ook of ziekteclassificaties als diagnoses gecodeerd horen te worden of als afzonderlijke tumorstadium-/resectabiliteitsobservaties.
+8. **Verwijsformulier:** controleer de antwoordopties en inform consent-velden van Appendix 1 tegen het huidige lokale formulier en privacy-/verwijsbeleid. De vragenlijst is alleen een formulierdefinitie.
+9. **Workflow en eigenaarschap:** controleer of centra, hoofdbehandelaarschap, rolverdeling, contactroutes, Vecozo/XDS en MDO-planning nog actueel zijn. Deze lokale afspraken zijn niet als universele klinische regels behandeld.
 
 ## Validatiegrenzen
 

@@ -1,0 +1,89 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-relevante-observaties",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-relevante-observaties",
+  "version": "0.1.0",
+  "name": "PancreasRelevanteObservaties",
+  "title": "Relevante observatieconcepten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Concept-ValueSet met lokale Observation.code-concepten voor expliciet genoemde sociale anamnese, laboratoriumuitslagen, klinische gegevens en radiologische of pathologische bevindingen. Bevat geen patiëntwaarden, eenheden, referentiegebieden of diagnostische procedures.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-observation-codes",
+        "version": "0.1.0",
+        "concept": [
+          {
+            "code": "who-performance-status"
+          },
+          {
+            "code": "ca-19-9"
+          },
+          {
+            "code": "cea"
+          },
+          {
+            "code": "igg4"
+          },
+          {
+            "code": "bilirubin"
+          },
+          {
+            "code": "height"
+          },
+          {
+            "code": "body-weight"
+          },
+          {
+            "code": "weight-loss"
+          },
+          {
+            "code": "jaundice"
+          },
+          {
+            "code": "tobacco-use"
+          },
+          {
+            "code": "alcohol-use"
+          },
+          {
+            "code": "drug-use"
+          },
+          {
+            "code": "primary-tumor-location"
+          },
+          {
+            "code": "primary-tumor-size"
+          },
+          {
+            "code": "vascular-involvement"
+          },
+          {
+            "code": "lymph-node-involvement"
+          },
+          {
+            "code": "distant-metastases"
+          },
+          {
+            "code": "radiological-tnm-classification"
+          },
+          {
+            "code": "recist-response"
+          },
+          {
+            "code": "pancreatic-duct-diameter"
+          },
+          {
+            "code": "common-bile-duct-diameter"
+          },
+          {
+            "code": "pathology-diagnosis"
+          }
+        ]
+      }
+    ]
+  }
+}
