@@ -19,11 +19,13 @@ Run it
 docker run --rm -i markitdown:latest < Versie_0_99_Werkbestand_Zorgpad_TTNNO_Pancreas.docx > output.md
 ```
 
-# Terminology notes
+# Notes
 
-* dhd-rex-api
-* terminonogy.nictiz.nl via API
-* tx.fhir.org via API
+* Terminology
+    * dhd-rex-api
+    * terminonogy.nictiz.nl via API
+    * tx.fhir.org via API
+* FHIR R4 gebruik ai.zip
 
 # Skills
 

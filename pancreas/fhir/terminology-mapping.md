@@ -17,7 +17,7 @@ De gevraagde systemen zijn niet voor elk soort begrip van toepassing:
 | --- | --- | --- | --- |
 | `suspected-pancreatic-carcinoma` | — | — | Geen match; een verdenking mag niet als bevestigde maligniteit worden gecodeerd. |
 | `suspected-periampullary-process` | — | — | Geen eenduidige match; zowel anatomie als diagnose blijven onzeker. |
-| `pancreatic-carcinoma` | `372003004` — Primary malignant neoplasm of pancreas | `C25.9` — Maligne neoplasma van pancreas, niet gespecificeerd | Equivalent; DHD T-Rex diagnosethesaurus concept `85890`. |
+| `pancreatic-carcinoma` | `372003004` — Primary malignant neoplasm of pancreas | `C25.9` — Maligne neoplasma van pancreas, niet gespecificeerd | SNOMED wider: primaire maligniteit specificeert geen carcinoom; ICD-10 equivalent volgens de bestaande conceptmapping. DHD concept `85890`. |
 | `periampullary-process` | — | — | Geen eenduidige match; “periampullair proces” is niet één specifieke diagnose. |
 | `pancreatic-cyst` | `31258000` — Cyst of pancreas | `K86.2` — Cyste van pancreas | Equivalent; DHD T-Rex diagnosethesaurus concept `6383`. |
 | `resectable-pancreatic-carcinoma` | `372003004` | `C25.9` | Wider: doelcodes behouden de primaire maligniteit, niet de resectabiliteit. |
@@ -27,6 +27,16 @@ De gevraagde systemen zijn niet voor elk soort begrip van toepassing:
 | `metastatic-pancreatic-carcinoma` | `372003004` | `C25.9` | Wider en onvolledig: metastasen en hun locatie worden niet weergegeven. |
 
 De vijf ziekteclassificaties met een `wider`-mapping mogen niet worden gebruikt voor stadium- of behandelbesluiten zonder de lokale classificatie apart te behouden. Er is geen ICD-10-code voor de onzekerheid van de twee verdenkingen in de bron gevonden.
+
+### Directe DHD-hiërarchierelaties
+
+De [diagnose-ConceptMap](ConceptMap-pancreas-diagnoses.json) bevat aanvullend:
+
+- Voor pancreascarcinoom en de vijf classificaties: SNOMED CT `363418001` (maligne neoplasma van pancreas) en ICD-10-NL `C25` (maligne neoplasma van pancreas), beide breder. Dit zijn directe bovenliggende begrippen van respectievelijk DHD-concept `85890` en ICD-10 `C25.9`; classificatie en primaire oorsprong zijn niet uit deze bredere codes af te leiden.
+- Voor pancreascarcinoom: SNOMED CT `1651000119109` (primair adenocarcinoom van pancreas) is specifieker. De directe DHD-kinderen voor pancreaslichaam `93715005`, staart `94082003`, kop `372119009`, ductus `93939009` en eilandjes van Langerhans `93843007` zijn `inexact` ten opzichte van de lokale carcinoomcode: zij specificeren een primaire maligniteit op die locatie, niet noodzakelijk een carcinoom. Een DHD-kindrelatie met de bredere primaire maligniteit bewijst niet zelfstandig dat de doelcode een subtype van de lokale carcinoomcode is.
+- Voor pancreascyste: SNOMED CT `3855007` (aandoening van pancreas) is breder en `204808002` (congenitale pancreascyste) specifieker. De bron stelt geen congenitale oorzaak vast.
+
+Deze relaties zijn op 2026-11-27 getoetst aan de DHD SNOMED-boom en conceptdetails; `C25` is getoetst aan de DHD ICD-10-boom. De specifieke codes vereisen aanvullende gegevens en klinische review; ze zijn geen vervanging van de lokale code. De locatiecodes `C25.0`–`C25.4` zijn broers van `C25.9` in de ICD-10-boom, geen directe kinderen daarvan, en daarom niet als directe kinderen toegevoegd. Descendants van de algemene maligniteit zijn niet automatisch gemapt naar afzonderlijke resectabiliteits- of stadiumklassen: hun onderlinge relatie is niet vastgesteld.
 
 ## Relevante observaties
 
@@ -57,6 +67,8 @@ De vijf ziekteclassificaties met een `wider`-mapping mogen niet worden gebruikt 
 
 De LOINC-mappings zijn gezocht en code voor code geverifieerd via de NLM Clinical Tables LOINC API. De T-Rex API bevat geen LOINC-code system. De gekozen codes zijn conceptuele matches; meetmethode, specimen, schaal, referentiebereik en antwoordwaarden moeten afzonderlijk worden afgestemd.
 
+Voor de bestaande DHD-SNOMED-mappings van icterus en gewichtsverlies zijn geen voor dit zorgpad relevante directe hiërarchierelaties toegevoegd: het gevonden kind van icterus betreft neonatale icterus; voor gewichtsverlies gaf de DHD-boom geen kinderen. De ICD-10-ouder van `R17.0` specificeert nog steeds hyperbilirubinemie, wat niet zonder meer uit de lokale icteruscode volgt. Er is dus geen bredere equivalentie verondersteld. DHD biedt geen LOINC-hiërarchie.
+
 ## Activiteiten
 
 | Lokale code | SNOMED CT | NZa Zorgactiviteit (ZA) | Relatie en beperking |
@@ -74,6 +86,8 @@ De LOINC-mappings zijn gezocht en code voor code geverifieerd via de NLM Clinica
 | `care-transition` | — | — | Workflow-/overdrachtsconcept, geen bijpassende verrichtingscode. |
 
 Voor de geselecteerde ZA-afleidingen retourneerde T-Rex `active=true` en `authorized=false`. De API-documentatie verklaart `authorized` niet; behandel deze codes daarom als kandidaten en bevestig hun gebruiksstatus bij DHD/NZa voordat ze voor declaratie of productie worden gebruikt.
+
+De [activiteiten-ConceptMap](ConceptMap-pancreas-activiteiten.json) bevat daarnaast het direct bovenliggende SNOMED-concept `426808008` (endo-echografie van pancreas) als breder dan EUS-FNB, en de directe ERCP-kinderen `85201000146103` (metalen stent) en `85191000146100` (plastic stent) als specifieker. Het gekozen stenttype en de locatie moeten apart vaststaan; deze mappings schrijven geen behandeling voor. De DHD-ZA-afleidingen voor deze kinderen en de ouder zijn dezelfde reeds opgenomen ZA-codes; er is geen extra ZA-hiërarchie verondersteld. Bij samengestelde beeldvormings- en responsactiviteiten is een hiërarchierelatie met één procedurecomponent niet automatisch een relatie met de volledige activiteit; daarom zijn die kinderen niet automatisch toegevoegd.
 
 ## Bronnen en reproduceerbaarheid
 

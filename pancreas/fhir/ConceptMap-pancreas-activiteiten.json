@@ -50,6 +50,12 @@
               "display": "Fine needle biopsy of pancreas using endoscopic ultrasonography guidance (procedure)",
               "equivalence": "equivalent",
               "comment": "DHD T-Rex verrichtingenthesaurus conceptId 74292; SNOMED FSN beschrijft FNB onder EUS."
+            },
+            {
+              "code": "426808008",
+              "display": "Endoscopic ultrasound examination of pancreas (procedure)",
+              "equivalence": "wider",
+              "comment": "DHD T-Rex conceptId 105053; directe ouder van conceptId 74292 in de DHD SNOMED-boom, geraadpleegd op 2026-11-27. De doelcode specificeert geen biopsie."
             }
           ]
         },
@@ -62,6 +68,18 @@
               "display": "Endoscopic retrograde cholangiopancreatography using fluoroscopic guidance with contrast (procedure)",
               "equivalence": "equivalent",
               "comment": "DHD T-Rex verrichtingenthesaurus conceptId 69361."
+            },
+            {
+              "code": "85201000146103",
+              "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary metal stent in common bile duct stucture using fluoroscopic guidance (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 74342; direct kind van conceptId 69361 in de DHD SNOMED-boom, geraadpleegd op 2026-11-27. Stenttype en locatie moeten afzonderlijk vaststaan; deze mapping is geen behandeladvies."
+            },
+            {
+              "code": "85191000146100",
+              "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary plastic stent in common bile duct stucture using fluoroscopic guidance (procedure)",
+              "equivalence": "narrower",
+              "comment": "DHD T-Rex conceptId 74343; direct kind van conceptId 69361 in de DHD SNOMED-boom, geraadpleegd op 2026-11-27. Stenttype en locatie moeten afzonderlijk vaststaan; deze mapping is geen behandeladvies."
             }
           ]
         },
