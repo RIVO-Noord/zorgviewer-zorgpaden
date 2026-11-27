@@ -21,12 +21,8 @@ docker run --rm -i markitdown:latest < Versie_0_99_Werkbestand_Zorgpad_TTNNO_Pan
 
 # Notes
 
-* Terminology
-    * dhd-rex-api
-    * terminonogy.nictiz.nl via API
-    * tx.fhir.org via API
 * FHIR R4 gebruik ai.zip
 
 # Skills
 
-Voor het omzetten van het narratieve zorgpad naar traceerbare FHIR CPG-artefacten is de workspace-skill `pancreas-zorgpad-fhir` beschikbaar onder `.github/skills/`.
+Voor het omzetten van een narratief zorgpad naar traceerbare FHIR CPG-artefacten is de workspace-skill `zorgpad-to-fhir` beschikbaar onder `.github/skills/`.

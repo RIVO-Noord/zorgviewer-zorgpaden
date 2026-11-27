@@ -1,17 +1,20 @@
 ---
-name: pancreas-zorgpad-fhir
+name: zorgpad-to-fhir
 description: Zet een Nederlandstalig narratief zorgpad om naar traceerbare HL7 FHIR CPG-artefacten, met expliciete klinische en technische reviewpunten.
 ---
 
 # Narratief zorgpad naar FHIR CPG-artefacten
 
-Gebruik deze skill wanneer de gebruiker een narratief zorgpad, in het bijzonder het regionale zorgpad pancreascarcinoom, wil modelleren als HL7 FHIR-artefacten. De bron is leidend; maak geen patiëntspecifiek behandelplan en geef geen nieuw medisch advies.
+Gebruik deze skill wanneer de gebruiker een narratief zorgpad wil modelleren als HL7 FHIR-artefacten. De bron is leidend; maak geen patiëntspecifiek behandelplan en geef geen nieuw medisch advies.
 
 ## Bronnen en versiebeheer
 
 - Inspecteer eerst de volledige opgegeven Markdown-bron en de projectconfiguratie, bestaande FHIR-resources, canonieke URL-basis, FHIR-versie, IG-package en validatiecommando's. Volg bestaande projectconventies.
-- De standaardbron in deze workspace is `pancreas/Versie_0_99_Werkbestand_Zorgpad_TTNNO_Pancreas.md`.
+- Gebruik de door de gebruiker opgegeven zorgpadbron. Als niet duidelijk is welke bron bedoeld wordt, vraag de gebruiker om deze aan te wijzen.
 - Als `.github/skills/dhd-trex-api.md` aanwezig is, gebruik de beschreven DHD T-Rex API voor diagnoseconcepten (`thesaurus=1`) en verrichtingen (`thesaurus=2`). Haal voor kandidaatmatches ook `/api/concept/{conceptId}` op en controleer datum, specialisme, actieve status en afleidingen. Neem de API-velden `active` en `authorized` over als provenance; interpreteer een veld waarvan de betekenis niet is gedocumenteerd niet zelf.
+- Gebruik waar nodig aanvullend de API's van [Nictiz Terminologie](https://terminologie.nictiz.nl/) of [tx.fhir.org](https://tx.fhir.org/), bijvoorbeeld wanneer DHD een benodigd stelsel, een voorkeursterm, versie, hiërarchierelatie of mapping niet levert. Controleer per dienst de actuele API-documentatie, toegang, ondersteunde codestelsels en versies; rapporteer ontbrekende ondersteuning, autorisatie of onbereikbaarheid in plaats van een resultaat te verzinnen.
+- Voor tx.fhir.org is `https://tx.fhir.org/r4` de FHIR R4-basis; controleer `/metadata` en gebruik waar ondersteund onder meer `CodeSystem/$lookup`, `CodeSystem/$subsumes`, `ValueSet/$expand`, `ValueSet/$validate-code` en `ConceptMap/$translate`. Kies voor andere FHIR-versies het bijbehorende endpoint. Voor Nictiz: achterhaal eerst de gedocumenteerde API en toegangsvoorwaarden; ga niet ervan uit dat `https://terminologie.nictiz.nl/fhir` een FHIR-endpoint is. Een HTML-conceptpagina is geen API-respons.
+- Leg per resultaat de geraadpleegde dienst, API-operatie, peildatum, code-system-URI, editie/versie en zo nodig taal of taalreferentieset vast; vermeld expliciet wanneer een gegeven niet beschikbaar is. Controleer code, term, status en betekenis en beoordeel de relatie met het lokale bronconcept zelf. Interpreteer verschillen tussen nationale en internationale edities, voorkeurstermen, mappings en gebruiksrechten niet als uitwisselbaar zonder verificatie. Stuur geen patiëntgegevens naar externe diensten.
 - Gebruik voor alle informatie over HL7 CPG Recommendations uitsluitend de AI-bundel via <http://build.fhir.org/ig/HL7/cqf-recommendations/en/ai.zip>. Gebruik `index.md` eerst om de taak en formele publicatieversie te bepalen, daarna de relevante profiel-, resource-, checklist- en voorbeeldbestanden uit de ZIP (vooral de `*.ai.md` bestanden). Deze bundel beschrijft CPG IG v3.0.0-ballot op FHIR R4 (4.0.1); de continuous build/ballot is veranderlijk en niet hetzelfde als een definitieve publicatie. Raadpleeg geen websitepagina's, andere documentatie of bronnen buiten de AI-bundel voor CQF Recommendations.
 - Als de ZIP niet beschikbaar is, meld dit expliciet en vraag om de AI-bundel; vervang die niet door documentatie of webpagina's buiten de bundel. Volg daarnaast de FHIR-/CPG-versie uit de projectconfiguratie als die bestaat. Als projectconfiguratie of gebruikersdoel strijdig is met de ZIP-versie of geen passende canonieke URL-basis bevat, vraag om bevestiging voordat je publiceerbare artefacten maakt; conceptuele analyse en mapping mogen wel met gemarkeerde open punten.
 
@@ -38,7 +41,7 @@ Gebruik deze skill wanneer de gebruiker een narratief zorgpad, in het bijzonder 
 - Maak alleen een `ImplementationGuide`-pakket wanneer de gebruiker dat vraagt of de repository al een IG-project is. Voeg geen extra profielen, measures, questionnaires, CDS Hooks, SMART-configuratie of patiëntresources toe zonder concrete bronbehoefte.
 - Neem organisatieafspraken, verantwoordelijkheden, overdrachtsmomenten en tijdsnormen op als pathway-structuur of aanbevelingen wanneer ze relevant zijn; modelleer lokale logistiek niet automatisch als universele klinische beslislogica.
 - Bewaar de normatieve kracht van de brontekst: “overweeg”, “bij voorkeur”, “streef” en “moet” zijn niet uitwisselbaar. Maak aanbevelingen niet sterker of zwakker dan de bron.
-- De pancreasbron is versie 0.99 CONCEPT en bevat redactionele notities en mogelijk afwijkende intervallen of dubbelingen. Behoud die onzekerheid; maak een conceptstatus passend bij de bron en eis inhoudelijke beoordeling door bevoegde pancreaszorgprofessionals vóór implementatie of publicatie.
+- Houd rekening met de versie en status van de opgegeven bron en met eventuele redactionele notities, afwijkende intervallen of dubbelingen. Behoud die onzekerheid; maak een conceptstatus passend bij de bron en eis inhoudelijke beoordeling door bevoegde zorgprofessionals uit het betreffende vakgebied vóór implementatie of publicatie.
 
 ## Veiligheid en traceerbaarheid
 
