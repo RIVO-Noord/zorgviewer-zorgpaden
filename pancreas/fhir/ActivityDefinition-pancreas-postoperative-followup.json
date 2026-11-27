@@ -1,0 +1,58 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "pancreas-postoperative-followup",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableactivity|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-postoperative-followup",
+  "version": "0.1.0",
+  "name": "PancreasPostoperativeFollowup",
+  "title": "Postoperatieve follow-up",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele Task-activiteit voor het organiseren van postoperatieve follow-up. De frequentie en duur blijven beschrijvend totdat de verschillen in hoofdstuk 9 zijn afgestemd.",
+  "kind": "Task",
+  "intent": "proposal",
+  "code": {
+    "coding": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "code": "postoperative-follow-up",
+        "display": "Postoperatieve follow-up"
+      }
+    ],
+    "text": "Postoperatieve follow-up"
+  },
+  "relatedArtifact": [
+    {
+      "type": "depends-on",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-en-nazorg-activiteiten|0.1.0",
+      "display": "Behandelings- en nazorgactiviteiten uit het pancreaszorgpad"
+    },
+    {
+      "type": "citation",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 9."
+    }
+  ],
+  "dynamicValue": [
+    {
+      "path": "status",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'draft'"
+      }
+    },
+    {
+      "path": "intent",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'proposal'"
+      }
+    }
+  ]
+}

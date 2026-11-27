@@ -1,0 +1,58 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "pancreas-staging-imaging",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableactivity|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-staging-imaging",
+  "version": "0.1.0",
+  "name": "PancreasStagingImaging",
+  "title": "Pancreas-stadiëringsbeeldvorming",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele ServiceRequest-activiteit voor pancreas-stadiëringsbeeldvorming. De modaliteit en het protocol hangen af van de bronvermelde klinische situatie; codeer of bestel dit niet zonder lokale terminologie- en klinische review.",
+  "kind": "ServiceRequest",
+  "intent": "proposal",
+  "code": {
+    "coding": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "code": "pancreas-staging-imaging",
+        "display": "Pancreas-stadiëringsbeeldvorming"
+      }
+    ],
+    "text": "Pancreas-stadiëringsbeeldvorming"
+  },
+  "relatedArtifact": [
+    {
+      "type": "depends-on",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten|0.1.0",
+      "display": "Diagnostische activiteiten uit het pancreaszorgpad"
+    },
+    {
+      "type": "citation",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 2 en Appendix 4."
+    }
+  ],
+  "dynamicValue": [
+    {
+      "path": "status",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'draft'"
+      }
+    },
+    {
+      "path": "intent",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'proposal'"
+      }
+    }
+  ]
+}

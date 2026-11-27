@@ -1,0 +1,17 @@
+# Concept FHIR-artefacten — zorgpad pancreas
+
+Deze map bevat een conceptuele eerste omzetting van het narratieve zorgpad. De resources hebben `status: draft` en zijn niet geschikt voor klinisch gebruik of automatische ordergeneratie.
+
+## Bestanden
+
+- `PlanDefinition-regionaal-pancreaszorgpad.json` — CPGPathwayDefinition.
+- Zes `PlanDefinition-pancreas-*.json` deelplannen — CPGStrategyDefinition-resources.
+- `PlanDefinition-pancreas-*-advies.json` en overige aanbevelingsbestanden — CPGRecommendationDefinition-resources gekoppeld aan hun ActivityDefinition.
+- `ActivityDefinition-pancreas-*.json` — CPGComputableActivityDefinition-templates; aanvraagstatus en intent worden op draft/proposal gezet.
+- `CodeSystem-pancreas-care-activity-codes.json` en drie `ValueSet-pancreas-*.json` bestanden — lokale conceptcodes en bijbehorende activiteitensets.
+- `Questionnaire-ercp-eus-verwijzing.json` — formulierdefinitie naar Appendix 1.
+- `source-mapping.md` — bronkoppelingen, scope en klinische reviewpunten.
+
+Canonicals gebruiken de door de gebruiker opgegeven basis `http://rivo-noord.nl/fhir`. Resourceversie `0.1.0` duidt deze conceptuele export aan; de bron zelf is versie 0.99 CONCEPT. De resources volgen de profielnamen uit HL7 CPG IG 3.0.0-ballot (FHIR R4 4.0.1).
+
+De aanbevelingen en activiteiten zijn concepttemplates: toepasselijkheid, patiëntspecifieke gegevens en timing zijn niet als computable criteria gecodeerd. De ValueSets gebruiken lokale codes die rechtstreeks uit bronconcepten zijn afgeleid, niet SNOMED CT/LOINC-codes; er zijn nog geen ConceptMaps naar standaardterminologie. Er zijn geen medicatieorders of Library/CQL-logica gegenereerd. Zie [source-mapping.md](./source-mapping.md) voor de beperkingen en reviewpunten.

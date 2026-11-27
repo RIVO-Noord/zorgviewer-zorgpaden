@@ -1,0 +1,32 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-diagnostische-activiteiten",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten",
+  "version": "0.1.0",
+  "name": "PancreasDiagnostischeActiviteiten",
+  "title": "Diagnostische activiteiten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele ValueSet met lokale zorgpadcodes voor diagnostische activiteiten. De codes zijn geen standaardterminologie.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "version": "0.1.0",
+        "concept": [
+          {
+            "code": "pancreas-staging-imaging"
+          },
+          {
+            "code": "eus-fnb"
+          },
+          {
+            "code": "regional-mdt-review"
+          }
+        ]
+      }
+    ]
+  }
+}

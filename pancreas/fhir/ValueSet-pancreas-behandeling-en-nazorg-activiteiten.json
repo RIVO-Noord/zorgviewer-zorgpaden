@@ -1,0 +1,41 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-behandeling-en-nazorg-activiteiten",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-en-nazorg-activiteiten",
+  "version": "0.1.0",
+  "name": "PancreasBehandelingEnNazorgActiviteiten",
+  "title": "Behandelings- en nazorgactiviteiten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele ValueSet met lokale zorgpadcodes voor behandelplanning, responsbeoordeling, chirurgische beoordeling, follow-up, symptoomzorg en zorgoverdracht. De codes zijn geen standaardterminologie.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "version": "0.1.0",
+        "concept": [
+          {
+            "code": "systemic-therapy-planning"
+          },
+          {
+            "code": "systemic-response-assessment"
+          },
+          {
+            "code": "hpb-surgical-assessment"
+          },
+          {
+            "code": "postoperative-follow-up"
+          },
+          {
+            "code": "symptom-care"
+          },
+          {
+            "code": "care-transition"
+          }
+        ]
+      }
+    ]
+  }
+}

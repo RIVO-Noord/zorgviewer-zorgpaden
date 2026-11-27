@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-postoperatieve-followup",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-nazorg-en-symptoomzorg|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-postoperatieve-followup",
+  "version": "0.1.0",
+  "name": "PancreasPostoperatieveFollowup",
+  "title": "Postoperatieve follow-up",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling op basis van hoofdstuk 9. De genoemde controle-intervallen en het aantal chirurgische controles vragen onderlinge afstemming; er is geen uitvoerbare timing opgenomen.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstuk 9",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 9."
+    }
+  ],
+  "action": [
+    {
+      "title": "Plan postoperatieve follow-up",
+      "description": "De bron beschrijft controle na twee weken en follow-up tot vijf jaar, met genoemde intervallen per jaar. Geen routinematige beeldvorming en geen standaardrol voor CA 19-9 zijn eveneens vermeld. De conflicterende controlefrequenties moeten eerst worden afgestemd.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-postoperative-followup|0.1.0"
+    }
+  ]
+}

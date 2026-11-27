@@ -1,0 +1,58 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "pancreas-ercp-after-ct",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableactivity|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-ercp-after-ct",
+  "version": "0.1.0",
+  "name": "PancreasErcpAfterCt",
+  "title": "ERCP na CT-abdomen",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele ServiceRequest-activiteit voor ERCP. De bron stelt CT-abdomen vóór ERCP en noemt een streeftermijn van één week; deze volgorde en timing zijn niet als computable voorwaarden opgenomen.",
+  "kind": "ServiceRequest",
+  "intent": "proposal",
+  "code": {
+    "coding": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "code": "ercp",
+        "display": "ERCP"
+      }
+    ],
+    "text": "ERCP"
+  },
+  "relatedArtifact": [
+    {
+      "type": "depends-on",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-biliaire-drainage-activiteiten|0.1.0",
+      "display": "Biliaire drainageactiviteiten uit het pancreaszorgpad"
+    },
+    {
+      "type": "citation",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 4."
+    }
+  ],
+  "dynamicValue": [
+    {
+      "path": "status",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'draft'"
+      }
+    },
+    {
+      "path": "intent",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'proposal'"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "pancreas-care-activity-codes",
+  "url": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+  "version": "0.1.0",
+  "name": "PancreasCareActivityCodes",
+  "title": "Conceptcodes voor activiteiten uit het regionale pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Lokale, conceptuele codes voor activiteiten die expliciet in het regionale pancreaszorgpad versie 0.99 CONCEPT voorkomen. Dit is geen SNOMED CT-, LOINC- of andere standaardcodering. Behoud de lokale codes als bronconcepten en voeg pas na terminologische review ConceptMaps naar standaardterminologie toe.",
+  "caseSensitive": false,
+  "content": "complete",
+  "concept": [
+    {
+      "code": "pancreas-staging-imaging",
+      "display": "Pancreas-stadiëringsbeeldvorming",
+      "definition": "CT- en/of MRI-beeldvorming volgens de in het zorgpad beschreven pancreasprotocollen."
+    },
+    {
+      "code": "eus-fnb",
+      "display": "EUS met FNB",
+      "definition": "EUS met fine-needle biopsy volgens de bronvermelde indicaties."
+    },
+    {
+      "code": "regional-mdt-review",
+      "display": "Regionale pancreas-MDO-beoordeling",
+      "definition": "Bespreking of herbespreking van een patiënt in het regionale pancreas-MDO."
+    },
+    {
+      "code": "ercp",
+      "display": "ERCP",
+      "definition": "ERCP voor biliaire drainage volgens de bronvermelde voorwaarden."
+    },
+    {
+      "code": "alternative-biliary-drainage",
+      "display": "Alternatieve biliaire drainage",
+      "definition": "Overleg en keuze tussen PTCD of EUS-geleide drainage wanneer ERCP niet mogelijk of niet succesvol is."
+    },
+    {
+      "code": "systemic-therapy-planning",
+      "display": "Planning van systeemtherapie",
+      "definition": "Klinische en MDO-besluitvorming over systeemtherapie op basis van de bronvermelde patiënt- en ziektekenmerken."
+    },
+    {
+      "code": "systemic-response-assessment",
+      "display": "Responsbeoordeling tijdens systeemtherapie",
+      "definition": "Herbeoordeling met bronvermelde beeldvorming, tumormarkers en MDO-bespreking."
+    },
+    {
+      "code": "hpb-surgical-assessment",
+      "display": "Beoordeling door HPB-pancreascentrum",
+      "definition": "Beoordeling en voorbereiding voor eventuele pancreaschirurgie in het aangewezen pancreascentrum."
+    },
+    {
+      "code": "postoperative-follow-up",
+      "display": "Postoperatieve follow-up",
+      "definition": "Follow-up na pancreaschirurgie volgens het regionale zorgpad, onder voorbehoud van afstemming van de genoemde schema's."
+    },
+    {
+      "code": "symptom-care",
+      "display": "Symptoomgerichte en ondersteunende zorg",
+      "definition": "Beoordeling van pijn en behoefte aan ondersteunende of lokale behandeling."
+    },
+    {
+      "code": "care-transition",
+      "display": "Overdracht en coördinatie van zorg",
+      "definition": "Overdracht van hoofdbehandelaarschap, casemanager en relevante informatie tussen betrokken centra."
+    }
+  ]
+}

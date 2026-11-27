@@ -1,0 +1,58 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "pancreas-alternative-biliary-drainage",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableactivity|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-alternative-biliary-drainage",
+  "version": "0.1.0",
+  "name": "PancreasAlternativeBiliaryDrainage",
+  "title": "Alternatieve biliaire drainage",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele Task-activiteit voor overleg en keuze van een alternatief na niet-mogelijke of niet-succesvolle ERCP. PTCD of EUS-geleide drainage wordt niet automatisch geselecteerd.",
+  "kind": "Task",
+  "intent": "proposal",
+  "code": {
+    "coding": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "code": "alternative-biliary-drainage",
+        "display": "Alternatieve biliaire drainage"
+      }
+    ],
+    "text": "Alternatieve biliaire drainage"
+  },
+  "relatedArtifact": [
+    {
+      "type": "depends-on",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-biliaire-drainage-activiteiten|0.1.0",
+      "display": "Biliaire drainageactiviteiten uit het pancreaszorgpad"
+    },
+    {
+      "type": "citation",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 4."
+    }
+  ],
+  "dynamicValue": [
+    {
+      "path": "status",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'draft'"
+      }
+    },
+    {
+      "path": "intent",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'proposal'"
+      }
+    }
+  ]
+}

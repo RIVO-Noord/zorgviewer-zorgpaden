@@ -1,0 +1,29 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-biliaire-drainage-activiteiten",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-biliaire-drainage-activiteiten",
+  "version": "0.1.0",
+  "name": "PancreasBiliaireDrainageActiviteiten",
+  "title": "Biliaire drainageactiviteiten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele ValueSet met lokale zorgpadcodes voor ERCP en alternatieve biliaire drainage. De codes zijn geen standaardterminologie.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "version": "0.1.0",
+        "concept": [
+          {
+            "code": "ercp"
+          },
+          {
+            "code": "alternative-biliary-drainage"
+          }
+        ]
+      }
+    ]
+  }
+}

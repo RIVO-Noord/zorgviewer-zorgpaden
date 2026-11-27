@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-alternatieve-drainage",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-biliaire-drainage|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-alternatieve-drainage",
+  "version": "0.1.0",
+  "name": "PancreasAlternatieveDrainage",
+  "title": "Alternatieve biliaire drainage na ERCP",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling op basis van hoofdstuk 4. De keuze tussen PTCD en EUS-geleide drainage vereist individuele en expertbeoordeling en is niet als computable logic vastgelegd.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstuk 4",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 4."
+    }
+  ],
+  "action": [
+    {
+      "title": "Beoordeel alternatieve drainage en overleg met expertcentrum",
+      "description": "Bij niet-mogelijke of niet-succesvolle ERCP beschrijft de bron overleg met een MDL-arts uit het echelon-1 ziekenhuis en keuze voor een passend alternatief, waaronder PTCD of EUS-geleide drainage.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-alternative-biliary-drainage|0.1.0"
+    }
+  ]
+}

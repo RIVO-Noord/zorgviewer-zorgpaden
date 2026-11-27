@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-eus-advies",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-diagnostiek-verwijzing|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-eus-advies",
+  "version": "0.1.0",
+  "name": "PancreasEusAdvies",
+  "title": "EUS met FNB volgens indicatie",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling op basis van hoofdstuk 3. De bronvermelde indicaties zijn niet omgezet naar computable criteria; niet uitvoeren als automatische order.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstuk 3",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 3."
+    }
+  ],
+  "action": [
+    {
+      "title": "Overweeg EUS met FNB bij de beschreven indicaties",
+      "description": "De bron noemt EUS met FNB onder meer wanneer CT geen laesie toont, bij negatieve brush in een pancreaskoptumor, of bij geselecteerde fitte patiënten die in aanmerking komen voor preoperatieve behandeling of studies. EUS wordt niet gebruikt voor beoordeling van vasculaire betrokkenheid.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-eus-fnb|0.1.0"
+    }
+  ]
+}

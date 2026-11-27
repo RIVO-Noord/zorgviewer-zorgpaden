@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-mdo-beoordeling",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-diagnostiek-verwijzing|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-mdo-beoordeling",
+  "version": "0.1.0",
+  "name": "PancreasMdoBeoordeling",
+  "title": "Regionale pancreas-MDO-beoordeling",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling voor regionale MDO-bespreking op basis van hoofdstukken 1 en 5. Patiëntselectie en lokale aanmeldvoorwaarden zijn niet als computable criteria vastgelegd.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstukken 1 en 5",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstukken 1 en 5."
+    }
+  ],
+  "action": [
+    {
+      "title": "Verwijs en bespreek in het regionale pancreas-MDO",
+      "description": "De bron beschrijft regionale bespreking na work-up, aanmelding via het MDO-portaal en het aanleveren van klinische gegevens, beeldvorming en patiëntvoorkeuren. De administratieve verwijzing wijzigt volgens de bron niet vanzelf het hoofdbehandelaarschap.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-mdo-review|0.1.0"
+    }
+  ]
+}

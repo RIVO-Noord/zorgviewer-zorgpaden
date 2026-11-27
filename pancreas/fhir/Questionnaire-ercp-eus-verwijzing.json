@@ -1,0 +1,362 @@
+{
+  "resourceType": "Questionnaire",
+  "id": "ercp-eus-verwijzing",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computablequestionnaire|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/Questionnaire/ercp-eus-verwijzing",
+  "version": "0.1.0",
+  "name": "ErcpEusVerwijzing",
+  "title": "Verwijzing voor ERCP/EUS",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele FHIR Questionnaire op basis van Appendix 1 van het Regionaal Zorgpad Pancreastumoren versie 0.99 CONCEPT. Dit is een formulierdefinitie, geen ingevulde patiëntrespons; toets inhoud, terminologie, consent en lokale privacy-/verwijsprocessen vóór gebruik.",
+  "subjectType": [
+    "Patient"
+  ],
+  "item": [
+    {
+      "linkId": "referral",
+      "text": "Verwijzing",
+      "type": "group",
+      "item": [
+        {
+          "linkId": "procedure",
+          "text": "Gevraagde procedure",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "ERCP"
+            },
+            {
+              "valueString": "Orale EUS +/- FNB"
+            },
+            {
+              "valueString": "Combinatie EUS en ERCP"
+            }
+          ]
+        },
+        {
+          "linkId": "receiving-hospital",
+          "text": "Ontvangend ziekenhuis",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Frisius MC"
+            },
+            {
+              "valueString": "Martini ziekenhuis"
+            },
+            {
+              "valueString": "Treant ziekenhuis"
+            },
+            {
+              "valueString": "UMCG"
+            },
+            {
+              "valueString": "Anders"
+            }
+          ]
+        },
+        {
+          "linkId": "indication",
+          "text": "Indicatie",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "linkId": "planning",
+      "text": "Planningsgerelateerde vragen",
+      "type": "group",
+      "item": [
+        {
+          "linkId": "requested-term",
+          "text": "Gewenste termijn",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Binnen 1 week"
+            },
+            {
+              "valueString": "Anders"
+            }
+          ]
+        },
+        {
+          "linkId": "requested-term-reason",
+          "text": "Reden voor een andere termijn",
+          "type": "text"
+        },
+        {
+          "linkId": "setting",
+          "text": "Gewenste setting",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Dagbehandeling"
+            },
+            {
+              "valueString": "Klinisch met terugplaatsing"
+            },
+            {
+              "valueString": "Klinisch met overname"
+            }
+          ]
+        },
+        {
+          "linkId": "sedation",
+          "text": "Gewenste sedatie",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Lichte sedatie"
+            },
+            {
+              "valueString": "Propofol"
+            },
+            {
+              "valueString": "Algehele anesthesie"
+            }
+          ]
+        },
+        {
+          "linkId": "sedation-reason",
+          "text": "Reden voor algehele anesthesie",
+          "type": "text"
+        },
+        {
+          "linkId": "special-requirements",
+          "text": "Specifieke benodigdheden",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "linkId": "patient-information",
+      "text": "Patiëntgerelateerde vragen",
+      "type": "group",
+      "item": [
+        {
+          "linkId": "resuscitation-policy",
+          "text": "Reanimatiebeleid",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Code A"
+            },
+            {
+              "valueString": "Code B - niet reanimeren"
+            },
+            {
+              "valueString": "Code B - niet beademen"
+            },
+            {
+              "valueString": "Code B - geen IC"
+            }
+          ]
+        },
+        {
+          "linkId": "allergies",
+          "text": "Allergieën",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "Ja"
+            }
+          ]
+        },
+        {
+          "linkId": "allergies-details",
+          "text": "Toelichting allergieën",
+          "type": "text"
+        },
+        {
+          "linkId": "asa-class",
+          "text": "ASA-klasse",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "I"
+            },
+            {
+              "valueString": "II"
+            },
+            {
+              "valueString": "III"
+            },
+            {
+              "valueString": "IV"
+            }
+          ]
+        },
+        {
+          "linkId": "implanted-device",
+          "text": "Pacemaker, ICD of neurostimulator",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "Pacemaker"
+            },
+            {
+              "valueString": "ICD"
+            },
+            {
+              "valueString": "Neurostimulator"
+            }
+          ]
+        },
+        {
+          "linkId": "cardiac-history",
+          "text": "Relevante cardiale voorgeschiedenis",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "Atriumfibrilleren"
+            },
+            {
+              "valueString": "Ernstig hartfalen"
+            },
+            {
+              "valueString": "Myocardinfarct <12 maanden geleden"
+            },
+            {
+              "valueString": "Mechanische hartklep"
+            }
+          ]
+        },
+        {
+          "linkId": "pulmonary-history",
+          "text": "Relevante pulmonale voorgeschiedenis",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "COPD Gold III"
+            },
+            {
+              "valueString": "COPD Gold IV"
+            },
+            {
+              "valueString": "OSAS"
+            },
+            {
+              "valueString": "Anders"
+            }
+          ]
+        },
+        {
+          "linkId": "pulmonary-history-details",
+          "text": "Toelichting pulmonale voorgeschiedenis",
+          "type": "text"
+        },
+        {
+          "linkId": "neurological-history",
+          "text": "Relevante neurologische voorgeschiedenis",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "iCVA <6 maanden geleden"
+            },
+            {
+              "valueString": "Anders"
+            }
+          ]
+        },
+        {
+          "linkId": "neurological-history-details",
+          "text": "Toelichting neurologische voorgeschiedenis",
+          "type": "text"
+        },
+        {
+          "linkId": "diabetes",
+          "text": "Diabetes mellitus",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "Ja, orale middelen; dosisaanpassing is besproken"
+            },
+            {
+              "valueString": "Ja, insuline; dosisaanpassing is besproken"
+            },
+            {
+              "valueString": "Ja, orale middelen en insuline; dosisaanpassing is besproken"
+            }
+          ]
+        },
+        {
+          "linkId": "anticoagulants",
+          "text": "Bloedverdunners",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueString": "Nee"
+            },
+            {
+              "valueString": "TAR"
+            },
+            {
+              "valueString": "Dubbele TAR"
+            },
+            {
+              "valueString": "DOAC"
+            },
+            {
+              "valueString": "Acenocoumarol"
+            },
+            {
+              "valueString": "Fenprocoumon"
+            }
+          ]
+        },
+        {
+          "linkId": "anticoagulant-interruption-plan",
+          "text": "Afspraken over onderbreken van bloedverdunners",
+          "type": "text"
+        },
+        {
+          "linkId": "informed-consent",
+          "text": "Procedure, indicatie, alternatieven en complicatierisico's besproken en informed consent verkregen",
+          "type": "boolean"
+        },
+        {
+          "linkId": "informed-consent-reason",
+          "text": "Reden indien informed consent niet is verkregen",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "linkId": "accompanying-information",
+      "text": "Voeg een recente poliklinische brief toe met ten minste anamnese, laboratoriumonderzoek, beschikbare CT/MRI-verslagen, actuele medicatie en relevante voorgeschiedenis. Verstuur CT- en/of MRI-beelden via XDS bij verwijzing voor EUS of ERCP.",
+      "type": "display"
+    },
+    {
+      "linkId": "referral-call",
+      "text": "De verwijzer licht een ERCP-verwijzing telefonisch toe aan het ontvangende ziekenhuis en bespreekt de actuele wachttijd.",
+      "type": "display"
+    }
+  ]
+}

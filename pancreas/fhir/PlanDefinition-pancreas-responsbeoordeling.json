@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-responsbeoordeling",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-systeemtherapie-lapc|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-responsbeoordeling",
+  "version": "0.1.0",
+  "name": "PancreasResponsbeoordeling",
+  "title": "Responsbeoordeling tijdens systeemtherapie",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling op basis van hoofdstukken 6 en 8. De afwijkende intervallen in de bron zijn niet geharmoniseerd en er is geen uitvoerbare timing opgenomen.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstukken 6 en 8",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstukken 6 en 8."
+    }
+  ],
+  "action": [
+    {
+      "title": "Herbeoordeel respons met beeldvorming, tumormarkers en MDO",
+      "description": "De bron noemt herhaalde CT-thorax/abdomen, CA19-9/CEA, selectief FDG-PET en herbespreking in het regionale MDO. De timing is tegenstrijdig en blijft open voor klinische afstemming.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-response-assessment|0.1.0"
+    }
+  ]
+}

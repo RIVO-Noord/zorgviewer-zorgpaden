@@ -1,0 +1,72 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-operatieve-behandeling",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-strategydefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/regionaal-pancreaszorgpad|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-operatieve-behandeling",
+  "version": "0.1.0",
+  "name": "PancreasOperatieveBehandeling",
+  "title": "Operatieve behandeling",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "workflow-definition"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele groepering van de regionale afspraken over centralisatie, prehabilitatie en operatieve behandeling. Geen operatieve order of behandelbesluit.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstuk 7",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 7."
+    }
+  ],
+  "action": [
+    {
+      "title": "Beoordeling voor resectie en voorbereiding",
+      "description": "De bron beschrijft MDO-beoordeling, centrale pancreaschirurgie en een maximale streefwachttijd van zes weken na MDO-bespreking, met prehabilitatie en beoordeling van de actualiteit van CT.",
+      "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-hpb-beoordeling|0.1.0",
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-common-process-cs",
+              "code": "guideline-based-care"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pancreasresectie in pancreascentrum",
+      "description": "De bron centraliseert pancreasresecties in het UMCG en beschrijft de operatieve benadering afhankelijk van tumorlocatie en vaatbetrokkenheid. De precieze indicatie blijft een klinisch MDO-besluit.",
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-common-process-cs",
+              "code": "guideline-based-care"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

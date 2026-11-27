@@ -1,0 +1,58 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "pancreas-care-transition",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableactivity|3.0.0-ballot"
+    ]
+  },
+  "url": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-care-transition",
+  "version": "0.1.0",
+  "name": "PancreasCareTransition",
+  "title": "Overdracht van zorg tussen centra",
+  "language": "nl",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptuele Task-activiteit voor overdracht en coördinatie tussen centra. Patiëntspecifieke hoofdbehandelaar, casemanager, ontvanger en communicatiekanaal moeten lokaal worden ingevuld.",
+  "kind": "Task",
+  "intent": "proposal",
+  "code": {
+    "coding": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "code": "care-transition",
+        "display": "Overdracht en coördinatie van zorg"
+      }
+    ],
+    "text": "Overdracht van zorg tussen centra"
+  },
+  "relatedArtifact": [
+    {
+      "type": "depends-on",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-en-nazorg-activiteiten|0.1.0",
+      "display": "Behandelings- en nazorgactiviteiten uit het pancreaszorgpad"
+    },
+    {
+      "type": "citation",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstuk 11."
+    }
+  ],
+  "dynamicValue": [
+    {
+      "path": "status",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'draft'"
+      }
+    },
+    {
+      "path": "intent",
+      "expression": {
+        "language": "text/fhirpath",
+        "expression": "'proposal'"
+      }
+    }
+  ]
+}

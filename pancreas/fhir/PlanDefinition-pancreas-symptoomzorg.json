@@ -1,0 +1,56 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "pancreas-symptoomzorg",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-recommendationdefinition|3.0.0-ballot",
+      "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-computableplandefinition|3.0.0-ballot"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/uv/cpg/StructureDefinition/cpg-partOf",
+      "valueCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-nazorg-en-symptoomzorg|0.1.0"
+    }
+  ],
+  "url": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-symptoomzorg",
+  "version": "0.1.0",
+  "name": "PancreasSymptoomzorg",
+  "title": "Beoordeling van pijn en ondersteuningsbehoefte",
+  "language": "nl",
+  "type": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+        "code": "eca-rule"
+      }
+    ]
+  },
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Conceptaanbeveling op basis van hoofdstukken 9-11. Geen pijnmedicatie, radiotherapie of ablatie wordt als order gegenereerd.",
+  "relatedArtifact": [
+    {
+      "type": "citation",
+      "label": "Bron: hoofdstukken 9-11",
+      "citation": "Regionaal Zorgpad Pancreastumoren, versie 0.99 CONCEPT, hoofdstukken 9-11."
+    }
+  ],
+  "action": [
+    {
+      "title": "Beoordeel pijn en ondersteuningsbehoefte",
+      "description": "De bron noemt behandeling volgens de WHO-pijnladder, overweging van verwijzing naar het pijnteam, palliatieve radiotherapie of coeliacusblokkade bij onvoldoende effect of bijwerkingen, en ondersteunende zorg. De klinische keuze blijft bij het behandelteam.",
+      "type": {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/action-type",
+            "code": "create"
+          }
+        ]
+      },
+      "definitionCanonical": "http://rivo-noord.nl/fhir/ActivityDefinition/pancreas-symptom-care|0.1.0"
+    }
+  ]
+}
