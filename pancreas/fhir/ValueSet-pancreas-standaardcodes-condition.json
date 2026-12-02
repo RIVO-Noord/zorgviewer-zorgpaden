@@ -58,6 +58,22 @@
           {
             "code": "204808002",
             "display": "Congenital cyst of pancreas (disorder)"
+          },
+          {
+            "code": "363417006",
+            "display": "Malignant neoplasm of ampulla of Vater (disorder)"
+          },
+          {
+            "code": "254609000",
+            "display": "Carcinoma of ampulla of Vater (disorder)"
+          },
+          {
+            "code": "363416002",
+            "display": "Malignant neoplasm of extrahepatic bile duct (disorder)"
+          },
+          {
+            "code": "363403002",
+            "display": "Malignant neoplasm of duodenum (disorder)"
           }
         ]
       },
@@ -87,6 +103,18 @@
           {
             "code": "K86.2",
             "display": "Cyste van pancreas"
+          },
+          {
+            "code": "C24.1",
+            "display": "Maligne neoplasma van ampulla van Vater"
+          },
+          {
+            "code": "C24.0",
+            "display": "Maligne neoplasma van extrahepatische galweg"
+          },
+          {
+            "code": "C17.0",
+            "display": "Maligne neoplasma van duodenum"
           }
         ]
       }

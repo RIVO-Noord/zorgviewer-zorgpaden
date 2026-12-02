@@ -72,6 +72,42 @@
           ]
         },
         {
+          "code": "periampullary-process",
+          "display": "Periampullair proces",
+          "target": [
+            {
+              "code": "363417006",
+              "display": "Malignant neoplasm of ampulla of Vater (disorder)",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1109; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "254609000",
+              "display": "Carcinoma of ampulla of Vater (disorder)",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 98203; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "363416002",
+              "display": "Malignant neoplasm of extrahepatic bile duct (disorder)",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1108; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "363403002",
+              "display": "Malignant neoplasm of duodenum (disorder)",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1065; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "372119009",
+              "display": "Primary malignant neoplasm of head of pancreas (disorder)",
+              "equivalence": "relatedto",
+              "comment": "Zie pancreaskop-mapping bij pancreatic-carcinoma; opgehaald op 2026-11-27. Kandidaatlocatie van een periampullair proces; geen equivalent."
+            }
+          ]
+        },
+        {
           "code": "pancreatic-cyst",
           "display": "Pancreascyste",
           "target": [
@@ -225,6 +261,36 @@
               "display": "Maligne neoplasma van cauda van pancreas",
               "equivalence": "inexact",
               "comment": "DHD T-Rex conceptId 36311; actieve ICD-10-afleiding en kind van C25 in de ICD-10-boom, geraadpleegd op 2026-11-27. De specifieke tumorlocatie moet afzonderlijk zijn vastgesteld; de ICD-10-code specificeert geen histologie."
+            }
+          ]
+        },
+        {
+          "code": "periampullary-process",
+          "display": "Periampullair proces",
+          "target": [
+            {
+              "code": "C24.1",
+              "display": "Maligne neoplasma van ampulla van Vater",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1109; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "C24.0",
+              "display": "Maligne neoplasma van extrahepatische galweg",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1108; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "C17.0",
+              "display": "Maligne neoplasma van duodenum",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 1065; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
+            },
+            {
+              "code": "C25.0",
+              "display": "Maligne neoplasma van pancreaskop",
+              "equivalence": "relatedto",
+              "comment": "DHD T-Rex conceptId 36312; opgehaald op 2026-12-02. Het zorgpad noemt 'periampullair proces' zonder diagnose; dit is één mogelijke onderliggende locatie of diagnose en geen equivalent. Klinische review vereist."
             }
           ]
         },
