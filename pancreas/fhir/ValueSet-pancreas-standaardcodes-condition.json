@@ -1,0 +1,95 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-condition",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesCondition",
+  "title": "Standaardcodes voor Condition uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Inventaris van unieke standaardcodes voor Condition (diagnoses en ziekteclassificaties) uit ConceptMap-pancreas-diagnoses. Bevat ook bredere, specifiekere en inexacte kandidaatcodes; lidmaatschap betekent geen equivalentie of directe klinische toepasselijkheid. Raadpleeg ConceptMap-pancreas-diagnoses en terminology-mapping.md voor relaties en beperkingen.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "372003004",
+            "display": "Primary malignant neoplasm of pancreas (disorder)"
+          },
+          {
+            "code": "363418001",
+            "display": "Malignant neoplasm of pancreas (disorder)"
+          },
+          {
+            "code": "93715005",
+            "display": "Primary malignant neoplasm of body of pancreas (disorder)"
+          },
+          {
+            "code": "94082003",
+            "display": "Primary malignant neoplasm of tail of pancreas (disorder)"
+          },
+          {
+            "code": "372119009",
+            "display": "Primary malignant neoplasm of head of pancreas (disorder)"
+          },
+          {
+            "code": "1651000119109",
+            "display": "Primary adenocarcinoma of pancreas (disorder)"
+          },
+          {
+            "code": "93939009",
+            "display": "Primary malignant neoplasm of pancreatic duct (disorder)"
+          },
+          {
+            "code": "93843007",
+            "display": "Primary malignant neoplasm of islets of Langerhans (disorder)"
+          },
+          {
+            "code": "31258000",
+            "display": "Cyst of pancreas (disorder)"
+          },
+          {
+            "code": "3855007",
+            "display": "Disorder of pancreas (disorder)"
+          },
+          {
+            "code": "204808002",
+            "display": "Congenital cyst of pancreas (disorder)"
+          }
+        ]
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-nl",
+        "concept": [
+          {
+            "code": "C25.9",
+            "display": "Maligne neoplasma van pancreas, niet gespecificeerd"
+          },
+          {
+            "code": "C25",
+            "display": "Maligne neoplasma van pancreas"
+          },
+          {
+            "code": "C25.0",
+            "display": "Maligne neoplasma van pancreaskop"
+          },
+          {
+            "code": "C25.1",
+            "display": "Maligne neoplasma van corpus van pancreas"
+          },
+          {
+            "code": "C25.2",
+            "display": "Maligne neoplasma van cauda van pancreas"
+          },
+          {
+            "code": "K86.2",
+            "display": "Cyste van pancreas"
+          }
+        ]
+      }
+    ]
+  }
+}

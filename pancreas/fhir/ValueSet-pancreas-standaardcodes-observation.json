@@ -1,0 +1,112 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-observation",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-observation",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesObservation",
+  "title": "Standaardcodes voor Observation uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Inventaris van unieke standaardcodes voor Observation (metingen, sociale anamnese en bevindingen) uit ConceptMap-pancreas-observaties. Bevat ook inexacte, smallere en verwante kandidaatcodes (waaronder LOINC 34574-4 die doorgaans bij DiagnosticReport.code past, en bevindingen zoals icterus/gewichtsverlies die afhankelijk van het informatiemodel ook als Condition voorkomen). Raadpleeg ConceptMap-pancreas-observaties en terminology-mapping.md voor relaties en beperkingen.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://loinc.org",
+        "concept": [
+          {
+            "code": "89247-1",
+            "display": "ECOG Performance Status score"
+          },
+          {
+            "code": "109070-3",
+            "display": "Cancer Ag 19-9 [Measurement] in Serum or Plasma"
+          },
+          {
+            "code": "110108-8",
+            "display": "Carcinoembryonic Ag [Measurement] in Serum or Plasma"
+          },
+          {
+            "code": "2469-5",
+            "display": "IgG subclass 4 [Mass/volume] in Serum"
+          },
+          {
+            "code": "14631-6",
+            "display": "Bilirubin.total [Moles/volume] in Serum or Plasma"
+          },
+          {
+            "code": "8302-2",
+            "display": "Body height"
+          },
+          {
+            "code": "29463-7",
+            "display": "Body weight"
+          },
+          {
+            "code": "72166-2",
+            "display": "Tobacco smoking status"
+          },
+          {
+            "code": "112318-1",
+            "display": "Alcohol use status"
+          },
+          {
+            "code": "112064-1",
+            "display": "Drug use status [Interpretation]"
+          },
+          {
+            "code": "21855-2",
+            "display": "Primary site Cancer"
+          },
+          {
+            "code": "33728-7",
+            "display": "Size.maximum dimension in Tumor"
+          },
+          {
+            "code": "76397-9",
+            "display": "Lymph node involvement"
+          },
+          {
+            "code": "21907-1",
+            "display": "Distant metastases.clinical [Class] Cancer"
+          },
+          {
+            "code": "75620-5",
+            "display": "TNM clinical staging before treatment panel Cancer"
+          },
+          {
+            "code": "34574-4",
+            "display": "Pathology report final diagnosis"
+          }
+        ]
+      },
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "18165001",
+            "display": "Jaundice (finding)"
+          },
+          {
+            "code": "267024001",
+            "display": "Abnormal weight loss (finding)"
+          }
+        ]
+      },
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-nl",
+        "concept": [
+          {
+            "code": "R17.0",
+            "display": "Hyperbilirubinemie met vermelde geelzucht, niet elders geclassificeerd"
+          },
+          {
+            "code": "R63.4",
+            "display": "Abnormaal gewichtsverlies"
+          }
+        ]
+      }
+    ]
+  }
+}

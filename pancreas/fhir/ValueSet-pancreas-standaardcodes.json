@@ -9,79 +9,22 @@
   "experimental": true,
   "date": "2026-11-27",
   "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
-  "description": "Inventaris van unieke standaardcodes uit de bestaande pancreas-ConceptMaps voor diagnoses, observaties en activiteiten. De set bevat ook bredere, specifiekere, inexacte en verwante kandidaatcodes; lidmaatschap betekent geen equivalentie, klinische toepasselijkheid of geschiktheid voor een bepaald FHIR-element. Raadpleeg de ConceptMaps en terminology-mapping.md voor de relatie, beperkingen en herkomst. Niet gebruiken voor klinische beslissingen of declaraties zonder review.",
+  "description": "Overkoepelende inventaris van alle unieke standaardcodes uit de bestaande pancreas-ConceptMaps, samengesteld uit de drie gesplitste ValueSets voor Condition, Procedure en Observation. De set bevat ook bredere, specifiekere, inexacte en verwante kandidaatcodes; lidmaatschap betekent geen equivalentie, klinische toepasselijkheid of geschiktheid voor een bepaald FHIR-element. Raadpleeg de ConceptMaps en terminology-mapping.md voor de relatie, beperkingen en herkomst. Niet gebruiken voor klinische beslissingen of declaraties zonder review.",
   "compose": {
     "include": [
       {
-        "system": "http://snomed.info/sct",
-        "concept": [
-          { "code": "169069000", "display": "Computed tomography of chest (procedure)" },
-          { "code": "97531000146100", "display": "Computerized tomography of abdomen with intravenous contrast (procedure)" },
-          { "code": "98671000146101", "display": "Magnetic resonance imaging of upper abdomen with contrast (procedure)" },
-          { "code": "240221000146100", "display": "Fine needle biopsy of pancreas using endoscopic ultrasonography guidance (procedure)" },
-          { "code": "426808008", "display": "Endoscopic ultrasound examination of pancreas (procedure)" },
-          { "code": "712470002", "display": "Endoscopic retrograde cholangiopancreatography using fluoroscopic guidance with contrast (procedure)" },
-          { "code": "85201000146103", "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary metal stent in common bile duct stucture using fluoroscopic guidance (procedure)" },
-          { "code": "85191000146100", "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary plastic stent in common bile duct stucture using fluoroscopic guidance (procedure)" },
-          { "code": "135721000146100", "display": "Positron emission tomography from top of head to groin using F18-FDG (procedure)" },
-          { "code": "372003004", "display": "Primary malignant neoplasm of pancreas (disorder)" },
-          { "code": "363418001", "display": "Malignant neoplasm of pancreas (disorder)" },
-          { "code": "93715005", "display": "Primary malignant neoplasm of body of pancreas (disorder)" },
-          { "code": "94082003", "display": "Primary malignant neoplasm of tail of pancreas (disorder)" },
-          { "code": "372119009", "display": "Primary malignant neoplasm of head of pancreas (disorder)" },
-          { "code": "1651000119109", "display": "Primary adenocarcinoma of pancreas (disorder)" },
-          { "code": "93939009", "display": "Primary malignant neoplasm of pancreatic duct (disorder)" },
-          { "code": "93843007", "display": "Primary malignant neoplasm of islets of Langerhans (disorder)" },
-          { "code": "31258000", "display": "Cyst of pancreas (disorder)" },
-          { "code": "3855007", "display": "Disorder of pancreas (disorder)" },
-          { "code": "204808002", "display": "Congenital cyst of pancreas (disorder)" },
-          { "code": "18165001", "display": "Jaundice (finding)" },
-          { "code": "267024001", "display": "Abnormal weight loss (finding)" }
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition"
         ]
       },
       {
-        "system": "http://hl7.org/fhir/sid/icd-10-nl",
-        "concept": [
-          { "code": "C25.9", "display": "Maligne neoplasma van pancreas, niet gespecificeerd" },
-          { "code": "C25", "display": "Maligne neoplasma van pancreas" },
-          { "code": "C25.0", "display": "Maligne neoplasma van pancreaskop" },
-          { "code": "C25.1", "display": "Maligne neoplasma van corpus van pancreas" },
-          { "code": "C25.2", "display": "Maligne neoplasma van cauda van pancreas" },
-          { "code": "K86.2", "display": "Cyste van pancreas" },
-          { "code": "R17.0", "display": "Hyperbilirubinemie met vermelde geelzucht, niet elders geclassificeerd" },
-          { "code": "R63.4", "display": "Abnormaal gewichtsverlies" }
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure"
         ]
       },
       {
-        "system": "http://loinc.org",
-        "concept": [
-          { "code": "89247-1", "display": "ECOG Performance Status score" },
-          { "code": "109070-3", "display": "Cancer Ag 19-9 [Measurement] in Serum or Plasma" },
-          { "code": "110108-8", "display": "Carcinoembryonic Ag [Measurement] in Serum or Plasma" },
-          { "code": "2469-5", "display": "IgG subclass 4 [Mass/volume] in Serum" },
-          { "code": "14631-6", "display": "Bilirubin.total [Moles/volume] in Serum or Plasma" },
-          { "code": "8302-2", "display": "Body height" },
-          { "code": "29463-7", "display": "Body weight" },
-          { "code": "72166-2", "display": "Tobacco smoking status" },
-          { "code": "112318-1", "display": "Alcohol use status" },
-          { "code": "112064-1", "display": "Drug use status [Interpretation]" },
-          { "code": "21855-2", "display": "Primary site Cancer" },
-          { "code": "33728-7", "display": "Size.maximum dimension in Tumor" },
-          { "code": "76397-9", "display": "Lymph node involvement" },
-          { "code": "21907-1", "display": "Distant metastases.clinical [Class] Cancer" },
-          { "code": "75620-5", "display": "TNM clinical staging before treatment panel Cancer" },
-          { "code": "34574-4", "display": "Pathology report final diagnosis" }
-        ]
-      },
-      {
-        "system": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
-        "concept": [
-          { "code": "085042", "display": "CT onderzoek van de thorax, het hart en grote vaten inclusief inbrengen contrastmiddel." },
-          { "code": "087042", "display": "CT onderzoek van het abdomen, retroperitoneum, inclusief inbegrepen orale en/of rectale contraststof, met of onder toediening van een intraveneus contrastmiddel." },
-          { "code": "087097", "display": "MRI abdomen (excl. rectum, zie 087096)." },
-          { "code": "034388", "display": "Endo-echografie ter beoordeling bovenbuikorganen, inclusief eventuele biopten." },
-          { "code": "034694", "display": "Endoscopische retrograde cholangiopancreaticografie (ERCP) (zie 034698 voor ERCP met cholangioscopie)." },
-          { "code": "120501", "display": "PET WB (whole body), oncologie." }
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-observation"
         ]
       }
     ]

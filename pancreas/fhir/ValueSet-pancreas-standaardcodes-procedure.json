@@ -1,0 +1,87 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-procedure",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesProcedure",
+  "title": "Standaardcodes voor Procedure uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-27",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Inventaris van unieke standaardcodes voor Procedure (verrichtingen en diagnostische/therapeutische activiteiten) uit ConceptMap-pancreas-activiteiten. Bevat ook bredere en smallere component- of kandidaatcodes; lidmaatschap betekent geen equivalentie of geschiktheid voor declaratie/order. Raadpleeg ConceptMap-pancreas-activiteiten en terminology-mapping.md voor relaties en ZA-autorisatiestatus.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {
+            "code": "169069000",
+            "display": "Computed tomography of chest (procedure)"
+          },
+          {
+            "code": "97531000146100",
+            "display": "Computerized tomography of abdomen with intravenous contrast (procedure)"
+          },
+          {
+            "code": "98671000146101",
+            "display": "Magnetic resonance imaging of upper abdomen with contrast (procedure)"
+          },
+          {
+            "code": "240221000146100",
+            "display": "Fine needle biopsy of pancreas using endoscopic ultrasonography guidance (procedure)"
+          },
+          {
+            "code": "426808008",
+            "display": "Endoscopic ultrasound examination of pancreas (procedure)"
+          },
+          {
+            "code": "712470002",
+            "display": "Endoscopic retrograde cholangiopancreatography using fluoroscopic guidance with contrast (procedure)"
+          },
+          {
+            "code": "85201000146103",
+            "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary metal stent in common bile duct stucture using fluoroscopic guidance (procedure)"
+          },
+          {
+            "code": "85191000146100",
+            "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary plastic stent in common bile duct stucture using fluoroscopic guidance (procedure)"
+          },
+          {
+            "code": "135721000146100",
+            "display": "Positron emission tomography from top of head to groin using F18-FDG (procedure)"
+          }
+        ]
+      },
+      {
+        "system": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+        "concept": [
+          {
+            "code": "085042",
+            "display": "CT onderzoek van de thorax, het hart en grote vaten inclusief inbrengen contrastmiddel."
+          },
+          {
+            "code": "087042",
+            "display": "CT onderzoek van het abdomen, retroperitoneum, inclusief inbegrepen orale en/of rectale contraststof, met of onder toediening van een intraveneus contrastmiddel."
+          },
+          {
+            "code": "087097",
+            "display": "MRI abdomen (excl. rectum, zie 087096)."
+          },
+          {
+            "code": "034388",
+            "display": "Endo-echografie ter beoordeling bovenbuikorganen, inclusief eventuele biopten."
+          },
+          {
+            "code": "034694",
+            "display": "Endoscopische retrograde cholangiopancreaticografie (ERCP) (zie 034698 voor ERCP met cholangioscopie)."
+          },
+          {
+            "code": "120501",
+            "display": "PET WB (whole body), oncologie."
+          }
+        ]
+      }
+    ]
+  }
+}

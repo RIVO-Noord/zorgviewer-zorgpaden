@@ -8,11 +8,13 @@ Deze map bevat een conceptuele eerste omzetting van het narratieve zorgpad. De r
 - Zes `PlanDefinition-pancreas-*.json` deelplannen — CPGStrategyDefinition-resources.
 - `PlanDefinition-pancreas-*-advies.json` en overige aanbevelingsbestanden — CPGRecommendationDefinition-resources gekoppeld aan hun ActivityDefinition.
 - `ActivityDefinition-pancreas-*.json` — CPGComputableActivityDefinition-templates; aanvraagstatus en intent worden op draft/proposal gezet.
+- [plan-activity-diagram.md](./plan-activity-diagram.md) — diagram van alle PlanDefinitions, ActivityDefinitions en hun definitieverwijzingen.
 - `CodeSystem-pancreas-care-activity-codes.json` en drie `ValueSet-pancreas-*-activiteiten.json` bestanden — lokale conceptcodes en bijbehorende activiteitensets.
 - `CodeSystem-pancreas-diagnosis-codes.json` en `ValueSet-pancreas-diagnoses.json` — lokale concepten voor diagnoses en ziekteclassificaties uit de bron.
 - `CodeSystem-pancreas-observation-codes.json` en `ValueSet-pancreas-relevante-observaties.json` — lokale `Observation.code`-concepten voor sociale anamnese, relevante meetgegevens en bevindingen uit de bron.
 - `ConceptMap-pancreas-*.json` — conceptuele mappings naar SNOMED CT, LOINC, ICD-10-NL en NZa Zorgactiviteiten, waar een voldoende passende code beschikbaar is.
-- `ValueSet-pancreas-standaardcodes.json` — gecombineerde inventaris van alle unieke standaarddoelcodes uit de drie ConceptMaps, inclusief bredere, specifiekere en inexacte kandidaten.
+- `ValueSet-pancreas-standaardcodes-condition.json`, `ValueSet-pancreas-standaardcodes-procedure.json` en `ValueSet-pancreas-standaardcodes-observation.json` — standaarddoelcodes uit de drie ConceptMaps, opgesplitst per FHIR-resourcesoort (`Condition`, `Procedure`, `Observation`), inclusief bredere, specifiekere en inexacte kandidaten.
+- `ValueSet-pancreas-standaardcodes.json` — overkoepelende inventaris die de drie gesplitste standaardcodes-ValueSets samenvoegt.
 - `terminology-mapping.md` — overzicht van gevonden mappings, niet-toepasselijke systemen, onzekere/partiële matches en API-bronnen.
 - `Questionnaire-ercp-eus-verwijzing.json` — formulierdefinitie naar Appendix 1.
 - `source-mapping.md` — bronkoppelingen, scope en klinische reviewpunten.
