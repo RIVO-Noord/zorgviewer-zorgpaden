@@ -42,6 +42,13 @@
     {
       "title": "Beoordeel alternatieve drainage en overleg met expertcentrum",
       "description": "Bij niet-mogelijke of niet-succesvolle ERCP beschrijft de bron overleg met een MDL-arts uit het echelon-1 ziekenhuis en keuze voor een passend alternatief, waaronder PTCD of EUS-geleide drainage.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: ERCP niet mogelijk of niet succesvol. PTCD na overleg; EUS-geleide drainage in principe bij palliatief beleid, in expertcentrum, bij CBD-dilatatie >12 mm (bij voorkeur >15 mm), zonder gastric outlet obstruction en met ervaren MDL-arts. Hoofdstuk 4.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

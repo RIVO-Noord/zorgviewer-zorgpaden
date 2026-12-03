@@ -42,6 +42,13 @@
     {
       "title": "Vraag pancreas-stadiëringsbeeldvorming aan",
       "description": "De bron beschrijft pancreasprotocol CT voor verdenking op pancreascarcinoom of peri-ampullair proces, en MRI-pancreas volgens protocol bij twijfel over diagnose of afgrenzing vóór eventuele galwegdrainage.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: verdenking pancreascarcinoom of ander peri-ampullair proces voor CT; bij twijfel over diagnose of onvoldoende afgrenzing op CT MRI-pancreas vóór eventuele drainage. Hoofdstuk 2.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

@@ -42,6 +42,13 @@
     {
       "title": "Bespreek systeemtherapie op basis van conditie en MDO-beleid",
       "description": "De bron beschrijft behandelopties gekoppeld aan ziektefase, WHO-performance status, behandelwens en eerdere therapie. De keuze blijft een klinische beslissing; dit artefact bevat geen medicatievoorschrift of dosering.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: bespreek behandeling volgens ziektefase, chemotherapiefitheid, behandelwens en eerdere therapie; vóór chemotherapie eerst PA. Hoofdstukken 6 en 8; geen automatische selectie of medicatieorder.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

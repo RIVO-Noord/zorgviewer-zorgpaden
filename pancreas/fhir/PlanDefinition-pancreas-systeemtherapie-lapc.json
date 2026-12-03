@@ -69,8 +69,119 @@
       ]
     },
     {
-      "title": "Responsbeoordeling tijdens inductiebehandeling",
-      "description": "De bron noemt herhaalde beeldvorming, tumormarkers en MDO-bespreking tijdens behandeling. Exacte intervallen verschillen tussen hoofdstuk 6 en hoofdstuk 8; zie de reviewpunten in source-mapping.md. Geen interval is daarom als geautomatiseerde timing vastgelegd.",
+      "id": "start-systeemtherapie",
+      "title": "Start systeemtherapie als tijdsanker",
+      "description": "Bron: hoofdstukken 6 en 8. Dit is een conceptueel tijdsanker voor de start van systeemtherapie, geen medicatieorder en geen bewijs dat therapie daadwerkelijk is gestart.",
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-common-process-cs",
+              "code": "guideline-based-care"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respons-2-maanden",
+      "title": "Responsbeoordeling na 2 maanden systeemtherapie",
+      "description": "Hoofdstuk 6: bij borderline resectabel of lokaal gevorderd pancreascarcinoom na 2 maanden voorbehandeling CT-thorax/abdomen, tumormarkers en MDO; hoofdstuk 8 beschrijft dit moment voor LAPC. PET na 8 weken wordt afzonderlijk in hoofdstuk 8 genoemd en vereist review.",
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "description": "Niet uitvoerbaar: borderline resectabel of lokaal gevorderd pancreascarcinoom tijdens voorbehandeling; zie hoofdstukken 6 en 8.",
+            "language": "text/cql"
+          }
+        }
+      ],
+      "relatedAction": [
+        {
+          "actionId": "start-systeemtherapie",
+          "relationship": "after-start",
+          "offsetDuration": {
+            "value": 2,
+            "unit": "maanden",
+            "system": "http://unitsofmeasure.org",
+            "code": "mo"
+          }
+        }
+      ],
+      "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-responsbeoordeling|0.1.0",
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-common-process-cs",
+              "code": "monitor-and-follow-up-of-patient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respons-4-maanden",
+      "title": "Responsbeoordeling na 4 maanden systeemtherapie",
+      "description": "Hoofdstuk 6: bij borderline resectabel of lokaal gevorderd pancreascarcinoom na 4 maanden voorbehandeling CT-thorax/abdomen, tumormarkers en MDO. PET-indicatie en afwijkende passages in hoofdstuk 8 vereisen review.",
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "description": "Niet uitvoerbaar: borderline resectabel of lokaal gevorderd pancreascarcinoom tijdens voorbehandeling; zie hoofdstukken 6 en 8.",
+            "language": "text/cql"
+          }
+        }
+      ],
+      "relatedAction": [
+        {
+          "actionId": "start-systeemtherapie",
+          "relationship": "after-start",
+          "offsetDuration": {
+            "value": 4,
+            "unit": "maanden",
+            "system": "http://unitsofmeasure.org",
+            "code": "mo"
+          }
+        }
+      ],
+      "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-responsbeoordeling|0.1.0",
+      "code": [
+        {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-common-process-cs",
+              "code": "monitor-and-follow-up-of-patient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "respons-6-maanden",
+      "title": "Responsbeoordeling na 6 maanden systeemtherapie",
+      "description": "Hoofdstuk 8 noemt dit aanvullende moment bij LAPC met CT, tumormarkers, MDO en FDG-PET/CT. De tekst bij PET bevat ook een voorwaarde over lage tumormarkers; afstemming is nodig met hoofdstuk 6.",
+      "condition": [
+        {
+          "kind": "applicability",
+          "expression": {
+            "description": "Niet uitvoerbaar: lokaal gevorderd pancreascarcinoom tijdens systeemtherapie; zie hoofdstuk 8 en de reviewpunten.",
+            "language": "text/cql"
+          }
+        }
+      ],
+      "relatedAction": [
+        {
+          "actionId": "start-systeemtherapie",
+          "relationship": "after-start",
+          "offsetDuration": {
+            "value": 6,
+            "unit": "maanden",
+            "system": "http://unitsofmeasure.org",
+            "code": "mo"
+          }
+        }
+      ],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-responsbeoordeling|0.1.0",
       "code": [
         {

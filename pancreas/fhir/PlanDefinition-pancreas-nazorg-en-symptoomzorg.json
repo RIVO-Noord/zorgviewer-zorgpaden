@@ -42,6 +42,13 @@
     {
       "title": "Postoperatieve follow-up",
       "description": "De bron beschrijft een eerste controle na twee weken, controles gedurende vijf jaar, geen routinematige beeldvorming en geen standaardrol voor CA 19-9. Een afwijkend genoemd aantal chirurgische controles moet klinisch worden afgestemd.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: postoperatieve follow-up na pancreaschirurgie; hoofdstuk 9.",
+          "language": "text/cql"
+        }
+      }],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-postoperatieve-followup|0.1.0",
       "code": [
         {
@@ -72,6 +79,13 @@
     {
       "title": "Lokale ablatie",
       "description": "De bron beperkt lokale ablatieve therapieën na chemotherapie voor lokaal gevorderd pancreascarcinoom in principe tot studieverband, met een genoemde uitzondering voor SBRT voor lokale pijnbehandeling. Dit is niet als order gecodeerd.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: lokale ablatie na chemotherapie voor LAPC alleen in studieverband; de bron noemt SBRT voor lokale pijnbehandeling als uitzondering. Hoofdstukken 8 en 10.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [

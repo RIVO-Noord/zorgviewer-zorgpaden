@@ -42,6 +42,13 @@
     {
       "title": "Verwijs voor beoordeling en voorbereiding door het pancreascentrum",
       "description": "De bron beschrijft centrale pancreaschirurgie, MDO-beoordeling, prehabilitatie en een streefwachttijd van maximaal zes weken na MDO-bespreking. Resectabiliteit en operabiliteit blijven klinische beslissingen.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeling in het kader van een mogelijke resectie na MDO; resectabiliteit, respons en conditie vereisen klinische beoordeling. Hoofdstukken 1, 6, 7 en 8.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

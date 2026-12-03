@@ -2,7 +2,7 @@
 
 Dit diagram toont alle 18 PlanDefinitions en 11 ActivityDefinitions in deze map. Een doorgetrokken pijl is een `action.definitionCanonical`-verwijzing; een gestippelde pijl wijst naar een actie zonder afzonderlijke definitieverwijzing. De labels tussen haakjes zijn resource-id's.
 
-Het diagram toont de structuur van de definities, **geen klinische volgorde of patiëntspecifiek behandelplan**. Alle resources zijn concept en vereisen klinische en technische beoordeling.
+Het diagram toont de structuur van de definities, **geen volledig klinisch beslisschema of patiëntspecifiek behandelplan**. De strategie bevat daarnaast tijdsrelaties voor responsbeoordeling na 2, 4 en 6 maanden; de gekoppelde voorwaarden zijn niet uitvoerbaar. Alle resources zijn concept en vereisen klinische en technische beoordeling.
 
 ```mermaid
 flowchart LR
@@ -41,6 +41,7 @@ flowchart LR
 
     N_verwijzing["Verwijzing en beoordeling van verdenking"]
     N_baseline["Besluitvorming en baseline vóór systeemtherapie"]
+    N_start["Start systeemtherapie<br/>(conceptueel tijdsanker)"]
     N_resectie["Pancreasresectie in pancreascentrum"]
     N_ablatie["Lokale ablatie"]
     N_informatie["Informatieoverdracht en bewaken van doorlooptijden"]
@@ -60,8 +61,11 @@ flowchart LR
     P_pancreas_biliaire_drainage --> P_pancreas_ercp_na_ct
     P_pancreas_biliaire_drainage --> P_pancreas_alternatieve_drainage
     P_pancreas_systeemtherapie_lapc --> P_pancreas_systeemtherapieplanning
-    P_pancreas_systeemtherapie_lapc --> P_pancreas_responsbeoordeling
+    P_pancreas_systeemtherapie_lapc -->|"na 2 maanden"| P_pancreas_responsbeoordeling
+    P_pancreas_systeemtherapie_lapc -->|"na 4 maanden"| P_pancreas_responsbeoordeling
+    P_pancreas_systeemtherapie_lapc -->|"na 6 maanden, LAPC"| P_pancreas_responsbeoordeling
     P_pancreas_systeemtherapie_lapc -.-> N_baseline
+    P_pancreas_systeemtherapie_lapc -.-> N_start
     P_pancreas_operatieve_behandeling --> P_pancreas_hpb_beoordeling
     P_pancreas_operatieve_behandeling -.-> N_resectie
     P_pancreas_nazorg_en_symptoomzorg --> P_pancreas_postoperatieve_followup
@@ -92,7 +96,7 @@ flowchart LR
     class P_pancreas_diagnostiek_verwijzing,P_pancreas_biliaire_drainage,P_pancreas_systeemtherapie_lapc,P_pancreas_operatieve_behandeling,P_pancreas_nazorg_en_symptoomzorg,P_pancreas_coordinatie_van_zorg strategy
     class P_pancreas_beeldvormingsadvies,P_pancreas_eus_advies,P_pancreas_mdo_beoordeling,P_pancreas_ercp_na_ct,P_pancreas_alternatieve_drainage,P_pancreas_systeemtherapieplanning,P_pancreas_responsbeoordeling,P_pancreas_hpb_beoordeling,P_pancreas_postoperatieve_followup,P_pancreas_symptoomzorg,P_pancreas_zorgoverdracht recommendation
     class A_pancreas_staging_imaging,A_pancreas_eus_fnb,A_pancreas_mdo_review,A_pancreas_ercp_after_ct,A_pancreas_alternative_biliary_drainage,A_pancreas_systemic_therapy_planning,A_pancreas_response_assessment,A_pancreas_hpb_surgical_assessment,A_pancreas_postoperative_followup,A_pancreas_symptom_care,A_pancreas_care_transition activity
-    class N_verwijzing,N_baseline,N_resectie,N_ablatie,N_informatie,N_evaluatie narrative
+    class N_verwijzing,N_baseline,N_start,N_resectie,N_ablatie,N_informatie,N_evaluatie narrative
 ```
 
 **Legenda:** blauw = pathway-PlanDefinition; groen = strategie-PlanDefinition; geel = aanbevelings-PlanDefinition; paars = ActivityDefinition; gestippeld = actie zonder definitieverwijzing.

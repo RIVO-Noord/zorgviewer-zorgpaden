@@ -57,6 +57,13 @@
     {
       "title": "Pancreasresectie in pancreascentrum",
       "description": "De bron centraliseert pancreasresecties in het UMCG en beschrijft de operatieve benadering afhankelijk van tumorlocatie en vaatbetrokkenheid. De precieze indicatie blijft een klinisch MDO-besluit.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: behandelteam beslist over resectie op basis van onder meer resectabiliteit, respons en conditie; hoofdstukken 1, 6, 7 en 8. Geen automatische operatie-indicatie.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [

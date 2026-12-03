@@ -15,7 +15,7 @@
   "experimental": true,
   "date": "2026-11-27",
   "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
-  "description": "Conceptuele Task-activiteit voor planning en bespreking van responsbeoordeling. De bron noemt beeldvorming en tumormarkers, maar de conflicterende momenten zijn niet als timing gecodeerd.",
+  "description": "Conceptuele Task-activiteit voor planning en bespreking van responsbeoordeling. De verwijzende strategie bevat de bronvermelde 2-, 4- en 6-maandsmomenten; de PET-passages verschillen en vereisen review. Geen uitvoerbare klinische regel.",
   "kind": "Task",
   "intent": "proposal",
   "code": {

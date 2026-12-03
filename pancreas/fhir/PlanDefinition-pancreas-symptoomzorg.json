@@ -42,6 +42,13 @@
     {
       "title": "Beoordeel pijn en ondersteuningsbehoefte",
       "description": "De bron noemt behandeling volgens de WHO-pijnladder, overweging van verwijzing naar het pijnteam, palliatieve radiotherapie of coeliacusblokkade bij onvoldoende effect of bijwerkingen, en ondersteunende zorg. De klinische keuze blijft bij het behandelteam.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel pijn en ondersteuningsbehoefte; voor de afzonderlijke opties noemt hoofdstuk 10 ernstige pijn voor overweging van een pijnteam en onvoldoende effect van medicamenteuze pijnbehandeling of bijwerkingen voor overweging van palliatieve radiotherapie of coeliacusblokkade. Deze voorwaarden gelden niet voor alle ondersteunende zorg.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

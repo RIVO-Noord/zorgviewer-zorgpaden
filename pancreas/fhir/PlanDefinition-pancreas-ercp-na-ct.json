@@ -42,6 +42,13 @@
     {
       "title": "Vraag ERCP aan na CT-abdomen",
       "description": "De bron stelt dat CT-abdomen vóór ERCP plaatsvindt en streeft naar ERCP binnen één week na CT. Bij twijfel over diagnose of afgrenzing wordt eerst MRI volgens pancreasprotocol verricht.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: indicaties volgens hoofdstuk 4 zijn cholangitis, jeuk door icterus, bilirubine >100 µmol/L met verwachte stijging tot 250 µmol/L rond operatie, of verhoogd bilirubine vóór neoadjuvante behandeling (bij FOLFIRINOX >25 µmol/L). CT vooraf; bij twijfel over diagnose of afgrenzing eerst MRI. De bron noemt een uitzondering bij onverwacht verdachte stenose tijdens ERCP.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

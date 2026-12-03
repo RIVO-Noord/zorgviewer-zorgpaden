@@ -71,6 +71,13 @@
     {
       "title": "EUS",
       "description": "Beschrijf de in hoofdstuk 3 genoemde indicaties voor EUS met FNB en de expliciete beperking dat EUS niet wordt gebruikt om vasculaire betrokkenheid te beoordelen.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel de indicaties en beperkingen voor EUS met FNB in hoofdstuk 3; geen standaard preoperatieve work-up bij primair resectabele op CT zichtbare tumor.",
+          "language": "text/cql"
+        }
+      }],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-eus-advies|0.1.0",
       "code": [
         {
@@ -86,6 +93,13 @@
     {
       "title": "Regionale MDO-verwijzing",
       "description": "Beschrijf de administratieve aanmelding, minimaal aan te leveren gegevens, MDO-doel en regionale planning. De bron stelt dat deze verwijzing op zichzelf het hoofdbehandelaarschap niet wijzigt.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: verdenking pancreascarcinoom of periampullair proces na work-up; zie hoofdstuk 1 voor klinische beoordeling bij WHO 3 en de beperking bij preexistent bedgebonden WHO 4.",
+          "language": "text/cql"
+        }
+      }],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-mdo-beoordeling|0.1.0",
       "code": [
         {

@@ -36,6 +36,13 @@
     {
       "title": "Diagnostiek en regionale verwijzing",
       "description": "Verwijzing, beeldvorming, EUS en bespreking in het regionale MDO; hoofdstukken 1-3 en 5.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: verdenking op een pancreastumor of peri-ampullair proces; voor afzonderlijke onderzoeken en verwijzing gelden aanvullende voorwaarden. Introductie en hoofdstukken 1-3 en 5.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [
@@ -51,6 +58,13 @@
     {
       "title": "Biliaire drainage",
       "description": "Regionale afspraken voor ERCP, PTCD en EUS-geleide galwegdrainage; hoofdstuk 4.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel de indicaties en voorwaarden voor galwegdrainage volgens hoofdstuk 4; de afzonderlijke technieken hebben eigen voorwaarden.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [
@@ -66,6 +80,13 @@
     {
       "title": "Systeemtherapie en lokaal gevorderd ziektebeeld",
       "description": "Systeemtherapie, responsbeoordeling en MDO-herbeoordeling; hoofdstukken 6 en 8.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel systeemtherapie en responsbeoordeling volgens ziektefase, behandelwens, fitheid en de afzonderlijke aanbevelingen in hoofdstukken 6 en 8.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [
@@ -81,6 +102,13 @@
     {
       "title": "Operatieve behandeling",
       "description": "Centralisatie van pancreasresecties en peri-operatieve afspraken; hoofdstuk 7.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: operatieve behandeling na klinische beoordeling en besluitvorming; hoofdstukken 6, 7 en 11. Geen automatische resectabiliteitsbeslissing.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [
@@ -96,6 +124,13 @@
     {
       "title": "Nazorg en symptoomgerichte ondersteuning",
       "description": "Postoperatieve follow-up, pijnbestrijding en lokale ablatie; hoofdstukken 9 en 10.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel postoperatieve follow-up, pijnbestrijding en lokale ablatie afzonderlijk volgens hoofdstukken 9 en 10; de voorwaarden verschillen per activiteit.",
+          "language": "text/cql"
+        }
+      }],
       "code": [
         {
           "coding": [

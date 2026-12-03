@@ -42,6 +42,13 @@
     {
       "title": "Overweeg EUS met FNB bij de beschreven indicaties",
       "description": "De bron noemt EUS met FNB onder meer wanneer CT geen laesie toont, bij negatieve brush in een pancreaskoptumor, of bij geselecteerde fitte patiënten die in aanmerking komen voor preoperatieve behandeling of studies. EUS wordt niet gebruikt voor beoordeling van vasculaire betrokkenheid.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: CT toont geen laesie, of negatieve brush bij pancreaskoptumor, of WHO 0/1 en in aanmerking voor neoadjuvante behandeling bij borderline resectabele of lokaal gevorderde tumor of beschreven studie. Geen standaard preoperatieve work-up bij primair resectabele, op CT zichtbare tumor; niet voor vaatbeoordeling. Hoofdstuk 3.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

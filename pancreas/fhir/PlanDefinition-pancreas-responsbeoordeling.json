@@ -30,7 +30,7 @@
   "experimental": true,
   "date": "2026-11-27",
   "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
-  "description": "Conceptaanbeveling op basis van hoofdstukken 6 en 8. De afwijkende intervallen in de bron zijn niet geharmoniseerd en er is geen uitvoerbare timing opgenomen.",
+  "description": "Conceptaanbeveling op basis van hoofdstukken 6 en 8. De verwijzende strategie beschrijft de 2-, 4- en 6-maandsmomenten; afwijkende PET-passages zijn niet geharmoniseerd. Geen uitvoerbare klinische logica.",
   "relatedArtifact": [
     {
       "type": "citation",
@@ -41,7 +41,14 @@
   "action": [
     {
       "title": "Herbeoordeel respons met beeldvorming, tumormarkers en MDO",
-      "description": "De bron noemt herhaalde CT-thorax/abdomen, CA19-9/CEA, selectief FDG-PET en herbespreking in het regionale MDO. De timing is tegenstrijdig en blijft open voor klinische afstemming.",
+      "description": "De bron noemt herhaalde CT-thorax/abdomen, CA19-9/CEA en MDO na 2 en 4 maanden voorbehandeling bij borderline resectabel of lokaal gevorderd pancreascarcinoom; hoofdstuk 8 noemt ook 6 maanden bij LAPC. PET-indicaties en -momenten verschillen tussen passages en vereisen review.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: responsbeoordeling tijdens voorbehandeling bij borderline resectabel of lokaal gevorderd pancreascarcinoom; het 6-maandsmoment staat in hoofdstuk 8 voor LAPC.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

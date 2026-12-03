@@ -42,6 +42,13 @@
     {
       "title": "Coördineer een overdracht tussen betrokken centra",
       "description": "De bron noemt warme overdracht tussen casemanagers, schriftelijke en telefonische communicatie en actieve deling van relevante uitslagen. Dit artefact definieert geen patiëntspecifieke ontvanger of workflow.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: bij overgang tussen centra en de in hoofdstuk 11 beschreven wisselingen van zorgfase; administratieve MDO-verwijzing alleen wijzigt het hoofdbehandelaarschap niet.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

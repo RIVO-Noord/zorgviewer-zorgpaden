@@ -42,6 +42,13 @@
     {
       "title": "Verwijs en bespreek in het regionale pancreas-MDO",
       "description": "De bron beschrijft regionale bespreking na work-up, aanmelding via het MDO-portaal en het aanleveren van klinische gegevens, beeldvorming en patiëntvoorkeuren. De administratieve verwijzing wijzigt volgens de bron niet vanzelf het hoofdbehandelaarschap.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: verdenking pancreascarcinoom of periampullair proces na work-up. Bij WHO 3 bepaalt de lokale behandelaar of wordt verwezen; preexistent bedgebonden patiënten met WHO 4 worden in opzet niet verwezen. Leeftijd is niet doorslaggevend. Hoofdstukken 1 en 5.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

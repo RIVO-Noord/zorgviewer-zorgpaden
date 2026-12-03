@@ -42,6 +42,13 @@
     {
       "title": "Plan postoperatieve follow-up",
       "description": "De bron beschrijft controle na twee weken en follow-up tot vijf jaar, met genoemde intervallen per jaar. Geen routinematige beeldvorming en geen standaardrol voor CA 19-9 zijn eveneens vermeld. De conflicterende controlefrequenties moeten eerst worden afgestemd.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: postoperatieve follow-up na pancreaschirurgie. Eerste controle na 2 weken; jaar 1 elke 3 maanden, jaar 2 elke 6 maanden, jaren 3-5 elke 12 maanden. De verhouding tot twee chirurgische controles vereist review. Geen routinematige beeldvorming behalve in studieverband; bij verdenking recidief noemt de bron CT. Hoofdstuk 9.",
+          "language": "text/cql"
+        }
+      }],
       "type": {
         "coding": [
           {

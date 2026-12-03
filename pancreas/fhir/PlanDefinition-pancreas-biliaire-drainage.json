@@ -42,6 +42,13 @@
     {
       "title": "ERCP na CT-abdomen",
       "description": "De bron stelt dat ERCP pas na CT-abdomen plaatsvindt en streeft naar uitvoering binnen één week na de CT. Bij twijfel over diagnose of afgrenzing wordt eerst MRI volgens pancreasprotocol verricht; de bron staat dan afwijking van de streeftermijn toe.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: beoordeel de ERCP-indicaties in hoofdstuk 4; CT gaat vooraf. Bij twijfel over diagnose of afgrenzing eerst MRI volgens pancreasprotocol; zie ook de uitzondering bij onverwacht verdachte stenose.",
+          "language": "text/cql"
+        }
+      }],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-ercp-na-ct|0.1.0",
       "code": [
         {
@@ -57,6 +64,13 @@
     {
       "title": "Alternatieve drainage en overleg",
       "description": "Bij een niet-succesvolle of niet-mogelijke ERCP beschrijft de bron overleg met een MDL-arts uit het echelon-1 ziekenhuis en mogelijke alternatieven PTCD of EUS-geleide drainage. EUS-geleide drainage is volgens de bron een expertcentrumprocedure en in principe voor palliatief beleid.",
+      "condition": [{
+        "kind": "applicability",
+        "expression": {
+          "description": "Niet uitvoerbaar: ERCP is niet mogelijk of niet succesvol; overleg en beoordeel het passende alternatief volgens hoofdstuk 4.",
+          "language": "text/cql"
+        }
+      }],
       "definitionCanonical": "http://rivo-noord.nl/fhir/PlanDefinition/pancreas-alternatieve-drainage|0.1.0",
       "code": [
         {
