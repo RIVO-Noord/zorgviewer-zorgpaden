@@ -1,0 +1,46 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-afspraakdiensten",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-afspraakdiensten",
+  "version": "0.1.0",
+  "name": "PancreasAfspraakdiensten",
+  "title": "Lokale planbare diensten uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Kandidaatdiensten voor Appointment.serviceType: contactmomenten en planbare onderzoeken en behandelingen, ook waar het zorgpad geen afzonderlijke afspraak voorschrijft. MDO kan een afspraak tussen zorgverleners zijn, zonder aanname dat de patiënt deelneemt. Geen patiëntafspraken.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+        "version": "0.1.0",
+        "concept": [
+          {"code": "first-outpatient-visit"},
+          {"code": "postoperative-surgical-check"},
+          {"code": "postoperative-followup"},
+          {"code": "ercp-intake"},
+          {"code": "casemanager-phone-followup"},
+          {"code": "dietitian-consult"}
+        ]
+      },
+      {
+        "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+        "version": "0.1.0",
+        "concept": [
+          {"code": "pancreas-staging-imaging"},
+          {"code": "eus-fnb"},
+          {"code": "ercp"},
+          {"code": "alternative-biliary-drainage"},
+          {"code": "regional-mdt-review"},
+          {"code": "systemic-therapy-planning"},
+          {"code": "systemic-response-assessment"},
+          {"code": "hpb-surgical-assessment"},
+          {"code": "pancreaticoduodenectomy"},
+          {"code": "distal-pancreatectomy-with-splenectomy"},
+          {"code": "symptom-care"}
+        ]
+      }
+    ]
+  }
+}

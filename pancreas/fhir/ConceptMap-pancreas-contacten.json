@@ -1,0 +1,135 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "pancreas-contacten",
+  "url": "http://rivo-noord.nl/fhir/ConceptMap/pancreas-contacten",
+  "version": "0.1.0",
+  "name": "PancreasContactenTerminologieMap",
+  "title": "Conceptmapping contacttypen en MDO uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Kandidaatmappings voor contacttypen en MDO; geen mapping bewijst dat een contact heeft plaatsgevonden, dat een dienst gepland is of dat een declaratie rechtmatig is. MDO is niet automatisch een Encounter met patiënt.",
+  "group": [
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+      "sourceVersion": "0.1.0",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "first-outpatient-visit",
+          "target": [{"code": "105251000146109", "display": "First consultation with outpatient (procedure)", "equivalence": "relatedto", "comment": "DHD T-Rex verrichtingenthesaurus concept 68316 actief op 2026-12-03; de bron noemt een eerste polibezoek, niet expliciet een eerste consult in de betekenis van deze code."}]
+        },
+        {
+          "code": "postoperative-surgical-check",
+          "target": [{"code": "93881000146109", "display": "Follow-up consultation with outpatient (procedure)", "equivalence": "relatedto", "comment": "DHD concept 68303 actief op 2026-12-03; alleen een kandidaat wanneer het daadwerkelijk een herhaal-polikliniekconsult betreft. De bron specificeert deze setting niet voor iedere controle."}]
+        },
+        {
+          "code": "postoperative-followup",
+          "target": [{"code": "93881000146109", "display": "Follow-up consultation with outpatient (procedure)", "equivalence": "relatedto", "comment": "DHD concept 68303 actief op 2026-12-03; de bron specificeert niet voor elke follow-upcontrole een herhaal-polikliniekconsult."}]
+        },
+        {
+          "code": "ercp-intake",
+          "target": [{"code": "448337001", "display": "Telemedicine consultation with patient (procedure)", "equivalence": "relatedto", "comment": "DHD concept 68314 actief op 2026-12-03; telefonische intake is optioneel en telemedicine consultation is niet gelijk aan iedere intake. DHD-term bij dit concept is telefonisch herhaalconsult; die status volgt niet uit de bron."}]
+        },
+        {
+          "code": "casemanager-phone-followup",
+          "target": [{"code": "448337001", "display": "Telemedicine consultation with patient (procedure)", "equivalence": "relatedto", "comment": "DHD concept 68314 actief op 2026-12-03; de bron noemt een telefonische controle van verwijzing door de casemanager, niet noodzakelijk een consult of herhaalconsult."}]
+        },
+        {
+          "code": "postoperative-hospital-stay",
+          "target": [{"code": "32485007", "display": "Hospital admission (procedure)", "equivalence": "relatedto", "comment": "DHD concept 68307 actief op 2026-12-03; een opname is niet hetzelfde als het volledige postoperatieve verblijf."}]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+      "sourceVersion": "0.1.0",
+      "target": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+      "element": [
+        {
+          "code": "first-outpatient-visit",
+          "target": [{"code": "190060", "display": "Eerste polikliniekbezoek.", "equivalence": "relatedto", "comment": "DHD concept 68316; afleiding active=true, authorized=false op 2026-12-03. Declaratiecriteria en het specialisme moeten afzonderlijk zijn vastgesteld."}]
+        },
+        {
+          "code": "postoperative-surgical-check",
+          "target": [{"code": "190013", "display": "Herhaal-polikliniekbezoek.", "equivalence": "relatedto", "comment": "DHD concept 68303; afleiding active=true, authorized=false op 2026-12-03. Een chirurgische controle is niet automatisch een herhaal-polikliniekbezoek."}]
+        },
+        {
+          "code": "postoperative-followup",
+          "target": [{"code": "190013", "display": "Herhaal-polikliniekbezoek.", "equivalence": "relatedto", "comment": "DHD concept 68303; afleiding active=true, authorized=false op 2026-12-03. Setting en declaratiecriteria moeten afzonderlijk zijn vastgesteld."}]
+        },
+        {
+          "code": "dietitian-consult",
+          "target": [{"code": "192990", "display": "Individuele zitting diëtetiek (per kwartier).", "equivalence": "relatedto", "comment": "DHD concept 67141; afleiding active=true, authorized=false op 2026-12-03. Het zorgpad bepaalt geen individueel contact, tijdseenheid of declaratiecriteria."}]
+        },
+        {
+          "code": "postoperative-hospital-stay",
+          "target": [{"code": "190021", "display": "Klinische opname", "equivalence": "relatedto", "comment": "DHD concept 68307; afleiding active=true, authorized=false op 2026-12-03. De opnamecode beschrijft niet het volledige verblijf of de genoemde opnameduur."}]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+      "sourceVersion": "0.1.0",
+      "target": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "targetVersion": "11.0.0",
+      "element": [
+        {
+          "code": "first-outpatient-visit",
+          "target": [{"code": "AMB", "display": "ambulatory", "equivalence": "wider", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. Deze klasse onderscheidt geen eerste bezoek. De geplande en feitelijke setting moeten afzonderlijk worden vastgesteld."}]
+        },
+        {
+          "code": "postoperative-hospital-stay",
+          "target": [{"code": "IMP", "display": "inpatient encounter", "equivalence": "wider", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. De klasse onderscheidt geen operatie of postoperatieve fase; de opnamesetting moet afzonderlijk worden vastgesteld."}]
+        },
+        {
+          "code": "ercp-intake",
+          "target": [{"code": "VR", "display": "virtual", "equivalence": "relatedto", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. De intake is optioneel en kan telefonisch zijn, maar kan ook anders plaatsvinden."}]
+        },
+        {
+          "code": "casemanager-phone-followup",
+          "target": [{"code": "VR", "display": "virtual", "equivalence": "relatedto", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. Alleen passend wanneer dit telefonische contact lokaal als virtuele Encounter of de setting van een geplande afspraak wordt geregistreerd."}]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "targetVersion": "11.0.0",
+      "element": [
+        {
+          "code": "pancreaticoduodenectomy",
+          "target": [{"code": "IMP", "display": "inpatient encounter", "equivalence": "relatedto", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. Hoofdstuk 7 noemt een postoperatieve opname; de instelling en geplande zorgsetting moeten voor een specifieke afspraak worden bevestigd."}]
+        },
+        {
+          "code": "distal-pancreatectomy-with-splenectomy",
+          "target": [{"code": "IMP", "display": "inpatient encounter", "equivalence": "relatedto", "comment": "HL7 ActEncounterCode; tx.fhir.org R4 ValueSet/$expand en CodeSystem/$lookup, versie 11.0.0, geraadpleegd op 2026-12-03. Hoofdstuk 7 noemt een postoperatieve opname; de instelling en geplande zorgsetting moeten voor een specifieke afspraak worden bevestigd."}]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+      "sourceVersion": "0.1.0",
+      "target": "http://snomed.info/sct",
+      "element": [
+        {
+          "code": "regional-mdt-review",
+          "target": [{"code": "384682003", "display": "Multidisciplinary care conference (procedure)", "equivalence": "wider", "comment": "DHD concept 68300 actief op 2026-12-03; het doel specificeert geen regionaal pancreas-MDO. Een MDO is niet automatisch een patiëntcontact."}]
+        }
+      ]
+    },
+    {
+      "source": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-care-activity-codes",
+      "sourceVersion": "0.1.0",
+      "target": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+      "element": [
+        {
+          "code": "regional-mdt-review",
+          "target": [{"code": "190005", "display": "Multidisciplinair overleg (MDO).", "equivalence": "wider", "comment": "DHD concept 68300; afleiding active=true, authorized=false op 2026-12-03. Het doel specificeert geen regionaal pancreas-MDO en is geen bewijs van patiëntaanwezigheid of recht op declaratie."}]
+        }
+      ]
+    }
+  ]
+}

@@ -26,6 +26,12 @@
             "code": "hpb-surgical-assessment"
           },
           {
+            "code": "pancreaticoduodenectomy"
+          },
+          {
+            "code": "distal-pancreatectomy-with-splenectomy"
+          },
+          {
             "code": "postoperative-follow-up"
           },
           {

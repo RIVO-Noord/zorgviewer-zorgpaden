@@ -1,0 +1,38 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-appointment",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesAppointment",
+  "title": "Kandidaatcodes voor Appointment.serviceType uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Kandidaatcodes voor de aard van planbare diensten in Appointment.serviceType; niet voor Appointment.appointmentType of status. Inclusie van verrichtingscodes is een voorstel voor lokale modellering: een code voor een uitgevoerde of declarabele verrichting is niet vanzelf een geschikt servicetype en bewijst geen uitvoering of afspraak. Een MDO kan een afspraak tussen zorgverleners zijn zonder patiëntdeelname. Raadpleeg de ConceptMaps en terminology-mapping.md.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {"code": "105251000146109", "display": "First consultation with outpatient (procedure)"},
+          {"code": "93881000146109", "display": "Follow-up consultation with outpatient (procedure)"},
+          {"code": "448337001", "display": "Telemedicine consultation with patient (procedure)"},
+          {"code": "384682003", "display": "Multidisciplinary care conference (procedure)"}
+        ]
+      },
+      {
+        "system": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+        "concept": [
+          {"code": "190060", "display": "Eerste polikliniekbezoek."},
+          {"code": "190013", "display": "Herhaal-polikliniekbezoek."},
+          {"code": "192990", "display": "Individuele zitting diëtetiek (per kwartier)."},
+          {"code": "190005", "display": "Multidisciplinair overleg (MDO)."}
+        ]
+      },
+      {
+        "valueSet": ["http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure"]
+      }
+    ]
+  }
+}

@@ -9,7 +9,7 @@
   "experimental": true,
   "date": "2026-11-27",
   "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
-  "description": "Overkoepelende inventaris van alle unieke standaardcodes uit de bestaande pancreas-ConceptMaps, samengesteld uit de drie gesplitste ValueSets voor Condition, Procedure en Observation. De set bevat ook bredere, specifiekere, inexacte en verwante kandidaatcodes; lidmaatschap betekent geen equivalentie, klinische toepasselijkheid of geschiktheid voor een bepaald FHIR-element. Raadpleeg de ConceptMaps en terminology-mapping.md voor de relatie, beperkingen en herkomst. Niet gebruiken voor klinische beslissingen of declaraties zonder review.",
+  "description": "Overkoepelende inventaris van standaardcodes voor Condition, Procedure, Observation, Encounter en Appointment en kandidaatklassen voor Encounter.class. De set bevat ook bredere, specifiekere, inexacte en verwante kandidaatcodes; lidmaatschap betekent geen equivalentie, klinische toepasselijkheid of geschiktheid voor een bepaald FHIR-element. Raadpleeg de ConceptMaps en terminology-mapping.md voor de relatie, beperkingen en herkomst. Niet gebruiken voor klinische beslissingen of declaraties zonder review.",
   "compose": {
     "include": [
       {
@@ -25,6 +25,26 @@
       {
         "valueSet": [
           "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-observation"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment"
+        ]
+      },
+      {
+        "valueSet": [
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointmenttype"
         ]
       }
     ]

@@ -54,6 +54,16 @@
       "definition": "Beoordeling en voorbereiding voor eventuele pancreaschirurgie in het aangewezen pancreascentrum."
     },
     {
+      "code": "pancreaticoduodenectomy",
+      "display": "Pancreaticoduodenectomie bij pancreaskoptumor",
+      "definition": "De in hoofdstuk 7 beschreven pylorus-resecting pancreaticoduodenectomie, in beginsel open; een robot-geassisteerde laparoscopische benadering is een toekomstig streven voor geselecteerde patiënten."
+    },
+    {
+      "code": "distal-pancreatectomy-with-splenectomy",
+      "display": "Pancreasstaartresectie met splenectomie",
+      "definition": "De in hoofdstuk 7 beschreven resectie van de pancreasstaart inclusief splenectomie; indien mogelijk laparoscopisch, eventueel robot-geassisteerd, of open."
+    },
+    {
       "code": "postoperative-follow-up",
       "display": "Postoperatieve follow-up",
       "definition": "Follow-up na pancreaschirurgie volgens het regionale zorgpad, onder voorbehoud van afstemming van de genoemde schema's."

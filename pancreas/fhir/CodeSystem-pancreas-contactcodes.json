@@ -1,0 +1,24 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "pancreas-contactcodes",
+  "url": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+  "version": "0.1.0",
+  "name": "PancreasContactcodes",
+  "title": "Lokale contacttypen uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Lokale bronconcepten voor mogelijke contacten of te plannen diensten. De codes beschrijven geen daadwerkelijk contact en maken geen patiëntafspraak aan.",
+  "caseSensitive": true,
+  "content": "complete",
+  "concept": [
+    {"code": "first-outpatient-visit", "display": "Eerste polibezoek", "definition": "Eerste polibezoek genoemd in hoofdstuk 11.1; verdere consult- en declaratiekenmerken zijn niet gespecificeerd."},
+    {"code": "postoperative-surgical-check", "display": "Postoperatieve chirurgische controle", "definition": "Chirurgische controle na operatie zoals beschreven in hoofdstukken 1 en 9."},
+    {"code": "postoperative-followup", "display": "Postoperatieve follow-upcontrole", "definition": "Controle binnen het in hoofdstuk 9 beschreven postoperatieve follow-upschema."},
+    {"code": "ercp-intake", "display": "Intake bij ERCP", "definition": "Eventuele intake bij het ontvangende ziekenhuis voor ERCP; wijze en uitvoering zijn lokaal te bepalen en kunnen telefonisch zijn, hoofdstuk 4."},
+    {"code": "casemanager-phone-followup", "display": "Telefonisch vervolgcontact casemanager", "definition": "Telefonisch contact van casemanager UMCG twee weken na het slechtnieuwsgesprek ter controle van de verwijzing en beantwoording van vragen, hoofdstuk 11.2."},
+    {"code": "dietitian-consult", "display": "Consult diëtetiek", "definition": "Inschakelen van diëtetiek tijdens diagnostiek en het aanbevolen diëtistenconsult postoperatief, hoofdstukken 1 en 9."},
+    {"code": "postoperative-hospital-stay", "display": "Opname rond pancreasoperatie", "definition": "Klinische opname met postoperatief verblijf na pancreasresectie zoals beschreven in hoofdstuk 7; de duur is afhankelijk van procedure en beloop."}
+  ]
+}

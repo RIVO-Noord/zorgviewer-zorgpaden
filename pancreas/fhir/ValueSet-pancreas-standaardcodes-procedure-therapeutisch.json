@@ -1,0 +1,38 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-procedure-therapeutisch",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-therapeutisch",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesProcedureTherapeutisch",
+  "title": "Standaardcodes voor therapeutische verrichtingen uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Inventaris van therapeutische verrichtingscodes uit ConceptMap-pancreas-activiteiten, inclusief operaties en ERCP met stent. Generieke ERCP-codes staan ook in de diagnostische set omdat zij beide toepassingsdoelen kunnen omvatten. Brede, specifiekere en inexacte kandidaten zijn geen equivalente vervanging; lidmaatschap geeft geen klinische toepasbaarheid of recht op declaratie aan. Raadpleeg de ConceptMap en terminology-mapping.md.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {"code": "712470002", "display": "Endoscopic retrograde cholangiopancreatography using fluoroscopic guidance with contrast (procedure)"},
+          {"code": "85201000146103", "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary metal stent in common bile duct stucture using fluoroscopic guidance (procedure)"},
+          {"code": "85191000146100", "display": "Endoscopic retrograde cholangiopancreatography with insertion of biliary plastic stent in common bile duct stucture using fluoroscopic guidance (procedure)"},
+          {"code": "116241004", "display": "Pancreaticoduodenectomy (procedure)"},
+          {"code": "1344964008", "display": "Laparoscopic pancreaticoduodenectomy (procedure)"},
+          {"code": "89631000146108", "display": "Open excision of tail of pancreas (procedure)"},
+          {"code": "90541000146109", "display": "Laparoscopic excision of tail of pancreas (procedure)"}
+        ]
+      },
+      {
+        "system": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+        "concept": [
+          {"code": "034694", "display": "Endoscopische retrograde cholangiopancreaticografie (ERCP) (zie 034698 voor ERCP met cholangioscopie)."},
+          {"code": "035430", "display": "Pancreatico-duodenectomie volgens Whipple."},
+          {"code": "035496", "display": "Pancreas operatie, open procedure (zie 035497 voor laparoscopisch)."},
+          {"code": "035497", "display": "Laparoscopische pancreas operatie (zie 035496 voor open procedure)."}
+        ]
+      }
+    ]
+  }
+}

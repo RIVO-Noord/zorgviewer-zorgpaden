@@ -1,0 +1,28 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-contacttypen",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-contacttypen",
+  "version": "0.1.0",
+  "name": "PancreasContacttypen",
+  "title": "Lokale contacttypen uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Inventaris van lokale kandidaattypen voor Encounter.type. Of telefonisch contact of een intake als Encounter wordt geregistreerd hangt af van lokale afspraken; er zijn geen patiëntgebonden Encounters.",
+  "compose": {
+    "include": [{
+      "system": "http://rivo-noord.nl/fhir/CodeSystem/pancreas-contactcodes",
+      "version": "0.1.0",
+      "concept": [
+        {"code": "first-outpatient-visit"},
+        {"code": "postoperative-surgical-check"},
+        {"code": "postoperative-followup"},
+        {"code": "ercp-intake"},
+        {"code": "casemanager-phone-followup"},
+        {"code": "dietitian-consult"},
+        {"code": "postoperative-hospital-stay"}
+      ]
+    }]
+  }
+}

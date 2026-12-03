@@ -94,6 +94,42 @@
               "comment": "DHD T-Rex conceptId 76299; PET is slechts één conditionele component van de samengestelde responsbeoordeling."
             }
           ]
+        },
+        {
+          "code": "pancreaticoduodenectomy",
+          "display": "Pancreaticoduodenectomie bij pancreaskoptumor",
+          "target": [
+            {
+              "code": "116241004",
+              "display": "Pancreaticoduodenectomy (procedure)",
+              "equivalence": "wider",
+              "comment": "DHD T-Rex conceptId 69676, actief op 2026-12-03, Heelkunde 0303. SNOMED specificeert pylorusresectie en operatietoegang niet; overeenstemming met de bronterm 'pyloris-resecting' vereist klinische review."
+            },
+            {
+              "code": "1344964008",
+              "display": "Laparoscopic pancreaticoduodenectomy (procedure)",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69675, actief op 2026-12-03, Heelkunde 0303; kind van 69676 in DHD SNOMED-boom. Laparoscopie is specifiek, maar pylorusresectie en robotassistentie zijn niet gespecificeerd. De bron noemt robot-geassisteerde laparoscopie als toekomstig streven."
+            }
+          ]
+        },
+        {
+          "code": "distal-pancreatectomy-with-splenectomy",
+          "display": "Pancreasstaartresectie met splenectomie",
+          "target": [
+            {
+              "code": "89631000146108",
+              "display": "Open excision of tail of pancreas (procedure)",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69686, actief op 2026-12-03, Heelkunde 0303. De code specificeert open toegang maar niet de bijbehorende splenectomie."
+            },
+            {
+              "code": "90541000146109",
+              "display": "Laparoscopic excision of tail of pancreas (procedure)",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69692, actief op 2026-12-03, Heelkunde 0303. De code specificeert laparoscopie maar niet splenectomie of eventuele robotassistentie."
+            }
+          ]
         }
       ]
     },
@@ -159,6 +195,36 @@
               "display": "PET WB (whole body), oncologie.",
               "equivalence": "narrower",
               "comment": "DHD T-Rex conceptId 76299; PET is slechts één conditionele component van de samengestelde responsbeoordeling. API markeert de afleiding actief."
+            }
+          ]
+        },
+        {
+          "code": "pancreaticoduodenectomy",
+          "display": "Pancreaticoduodenectomie bij pancreaskoptumor",
+          "target": [
+            {
+              "code": "035430",
+              "display": "Pancreatico-duodenectomie volgens Whipple.",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69676 en 69675, peildatum 2026-12-03, Heelkunde 0303; ZA-afleiding active=true, authorized=false. De code specificeert geen operatietoegang; toets interpretatie van de bronterm 'pyloris-resecting'."
+            }
+          ]
+        },
+        {
+          "code": "distal-pancreatectomy-with-splenectomy",
+          "display": "Pancreasstaartresectie met splenectomie",
+          "target": [
+            {
+              "code": "035496",
+              "display": "Pancreas operatie, open procedure (zie 035497 voor laparoscopisch).",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69686, peildatum 2026-12-03, Heelkunde 0303; ZA-afleiding active=true, authorized=false. Open toegang is specifiek; locatie en splenectomie zijn niet gespecificeerd."
+            },
+            {
+              "code": "035497",
+              "display": "Laparoscopische pancreas operatie (zie 035496 voor open procedure).",
+              "equivalence": "inexact",
+              "comment": "DHD T-Rex conceptId 69692 en 106703, peildatum 2026-12-03, Heelkunde 0303; ZA-afleiding active=true, authorized=false. Laparoscopie is specifiek; locatie, splenectomie en robotassistentie zijn niet gespecificeerd. Concept 106703 heeft geen SNOMED-code in DHD."
             }
           ]
         }

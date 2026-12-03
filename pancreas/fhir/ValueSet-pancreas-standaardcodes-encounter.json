@@ -1,0 +1,38 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-encounter",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesEncounter",
+  "title": "Kandidaatcodes voor Encounter.type uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Kandidaatcodes uit ConceptMap-pancreas-contacten voor Encounter.type. Op verzoek zijn ook ActEncounterCode-klassen als kandidaat opgenomen; Encounter.type en Encounter.class blijven verschillende elementen. De relaties zijn verwant of breder en niet equivalent; een consultatie, declaratie, opname of setting volgt niet automatisch uit het zorgpad. Controleer passendheid voor het lokale informatiemodel en ZA-declaratiecriteria.",
+  "compose": {
+    "include": [
+      {
+        "system": "http://snomed.info/sct",
+        "concept": [
+          {"code": "105251000146109", "display": "First consultation with outpatient (procedure)"},
+          {"code": "93881000146109", "display": "Follow-up consultation with outpatient (procedure)"},
+          {"code": "448337001", "display": "Telemedicine consultation with patient (procedure)"},
+          {"code": "32485007", "display": "Hospital admission (procedure)"}
+        ]
+      },
+      {
+        "system": "urn:oid:2.16.840.1.113883.2.4.3.27.15.5",
+        "concept": [
+          {"code": "190060", "display": "Eerste polikliniekbezoek."},
+          {"code": "190013", "display": "Herhaal-polikliniekbezoek."},
+          {"code": "192990", "display": "Individuele zitting diëtetiek (per kwartier)."},
+          {"code": "190021", "display": "Klinische opname"}
+        ]
+      },
+      {
+        "valueSet": ["http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"]
+      }
+    ]
+  }
+}

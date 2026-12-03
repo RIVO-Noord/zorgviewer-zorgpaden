@@ -1,0 +1,18 @@
+{
+  "resourceType": "ValueSet",
+  "id": "pancreas-standaardcodes-appointmenttype",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointmenttype",
+  "version": "0.1.0",
+  "name": "PancreasStandaardcodesAppointmentType",
+  "title": "Kandidaatcodes voor Appointment.appointmentType uit het pancreaszorgpad",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-12-03",
+  "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
+  "description": "Op verzoek opgenomen ActEncounterCode-kandidaten AMB, IMP en VR voor de geplande zorgsetting in Appointment.appointmentType. Deze codes beschrijven normaal de klasse van een Encounter, niet de afspraakstijl. FHIR R4 heeft voor Appointment.appointmentType een preferred binding met HL7 v2-0276; gebruik van ActCode vereist een expliciete lokale afspraak en review. Een geplande setting bewijst geen daadwerkelijk contact en is niet automatisch gelijk aan Encounter.class.",
+  "compose": {
+    "include": [{
+      "valueSet": ["http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"]
+    }]
+  }
+}

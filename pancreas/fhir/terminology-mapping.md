@@ -2,13 +2,14 @@
 
 ## Status en interpretatie
 
-Dit is een conceptmapping van de lokale codes uit de drie CodeSystems. Alleen bevestigde equivalenties zijn als `equivalent` gemarkeerd. `Wider`, `narrower`, `inexact` en `relatedto` betekenen dat de doelcode informatie verliest, specifieker is, of alleen verwant is; behandel die niet als exacte vervanging. Niet-gemapte begrippen zijn bewust open gelaten als de API geen passende code bood of de betekenis te breed/onzeker was.
+Dit is een conceptmapping van de lokale codes uit de CodeSystems. Alleen bevestigde equivalenties zijn als `equivalent` gemarkeerd. `Wider`, `narrower`, `inexact` en `relatedto` betekenen dat de doelcode informatie verliest, specifieker is, of alleen verwant is; behandel die niet als exacte vervanging. Niet-gemapte begrippen zijn bewust open gelaten als de API geen passende code bood of de betekenis te breed/onzeker was.
 
 De gevraagde systemen zijn niet voor elk soort begrip van toepassing:
 
 - Diagnoses/ziekteclassificaties: SNOMED CT en ICD-10-NL.
 - Meetgegevens en bevindingen: doorgaans LOINC en waar passend SNOMED CT.
 - Verrichtingen/activiteiten: SNOMED CT en NZa Zorgactiviteiten (ZA).
+- Contacten en planbare diensten: kandidaatcodes uit SNOMED CT en ZA; klassen voor `Encounter.class` afzonderlijk uit HL7 ActCode. Niet iedere verrichtings- of declaratiecode is geschikt als contacttype of afspraakdienst.
 - Een lege cel betekent “geen passende, voldoende onderbouwde mapping gevonden” of “niet van toepassing”; het betekent niet dat het concept niet voorkomt.
 
 ## Diagnoses en ziekteclassificaties
@@ -93,13 +94,38 @@ Voor de bestaande DHD-SNOMED-mappings van icterus en gewichtsverlies zijn geen v
 | `systemic-therapy-planning` | — | — | Geen afzonderlijke verrichting; geen passende code gevonden. |
 | `systemic-response-assessment` | `135721000146100` — PET F18-FDG van kruin tot lies | `120501` — PET WB oncologie | Narrower: PET is slechts één conditionele component van de samengestelde responsbeoordeling. DHD T-Rex concept `76299`. |
 | `hpb-surgical-assessment` | — | — | Geen specifieke code voor de beschreven HPB-beoordeling gevonden. |
+| `pancreaticoduodenectomy` | `116241004` — Pancreaticoduodenectomy; `1344964008` — Laparoscopic pancreaticoduodenectomy | `035430` — Pancreatico-duodenectomie volgens Whipple | SNOMED `116241004` wider: specificeert pylorusresectie of toegang niet. Laparoscopische SNOMED en ZA inexact. De bron noemt een open “pyloris-resecting” ingreep en robot-geassisteerde laparoscopie als toekomstig streven. DHD concepten `69676`, `69675`; klinische beoordeling van de bronterm en relatie noodzakelijk. |
+| `distal-pancreatectomy-with-splenectomy` | `89631000146108` — Open excision of tail of pancreas; `90541000146109` — Laparoscopic excision of tail of pancreas | `035496` — Pancreas operatie, open; `035497` — Laparoscopische pancreas operatie | Inexact: de toegang is specifieker dan het lokale bronconcept, maar geen doelcode specificeert de bijbehorende splenectomie; de ZA-codes specificeren ook de locatie niet. DHD concepten `69686`, `69692`, `106703`. |
 | `postoperative-follow-up` | — | — | Geen specifieke code gevonden; een generieke controlecode zou te breed zijn. |
 | `symptom-care` | — | — | Samengesteld zorgconcept; geen enkele code dekt de beschreven opties. |
 | `care-transition` | — | — | Workflow-/overdrachtsconcept, geen bijpassende verrichtingscode. |
 
 Voor de geselecteerde ZA-afleidingen retourneerde T-Rex `active=true` en `authorized=false`. De API-documentatie verklaart `authorized` niet; behandel deze codes daarom als kandidaten en bevestig hun gebruiksstatus bij DHD/NZa voordat ze voor declaratie of productie worden gebruikt.
 
+Voor de operatiecodes zijn DHD T-Rex-conceptdetails en de SNOMED-boom geraadpleegd op 2026-12-03, peildatum 2026-12-03, specialisme Heelkunde `0303`. De genoemde concepten zijn actief; de gebruikte ZA-afleidingen zijn `active=true`, `authorized=false`. API-resultaten vermelden geen SNOMED-editie of releaseversie. Het DHD-concept `106703` voor robot-geassisteerde caudale resectie bevat geen SNOMED-code; `035497` specificeert robotassistentie niet. Een gecombineerd doelconcept dat ook splenectomie specificeert is in de onderzochte DHD-resultaten niet gevonden. De bron noemt “pyloris-resecting”: de gevonden pylorussparende code `116242006` is daarom niet toegevoegd; laat de bedoelde techniek klinisch bevestigen. De lokale operatiecodes beschrijven bronactiviteiten, geen nieuwe ActivityDefinitions of operatieorders.
+
+De Procedure-ValueSet verwijst naar aparte [diagnostische](ValueSet-pancreas-standaardcodes-procedure-diagnostisch.json) en [therapeutische](ValueSet-pancreas-standaardcodes-procedure-therapeutisch.json) sets. Generieke ERCP-codes `712470002` en `034694` staan in beide, omdat hun omschrijving diagnostisch of therapeutisch gebruik niet onderscheidt; stent-specifieke codes staan alleen in de therapeutische set. Lidmaatschap zegt niets over het doel van een individuele verrichting. De sets bevatten uitsluitend de huidige ConceptMap-doelen en zijn geen volledige inventaris van alle in het zorgpad genoemde ingrepen: onder meer PTCD, EUS-geleide drainage en lokale ablatie zijn nog niet afzonderlijk gecodeerd.
+
 De [activiteiten-ConceptMap](ConceptMap-pancreas-activiteiten.json) bevat daarnaast het direct bovenliggende SNOMED-concept `426808008` (endo-echografie van pancreas) als breder dan EUS-FNB, en de directe ERCP-kinderen `85201000146103` (metalen stent) en `85191000146100` (plastic stent) als specifieker. Het gekozen stenttype en de locatie moeten apart vaststaan; deze mappings schrijven geen behandeling voor. De DHD-ZA-afleidingen voor deze kinderen en de ouder zijn dezelfde reeds opgenomen ZA-codes; er is geen extra ZA-hiërarchie verondersteld. Bij samengestelde beeldvormings- en responsactiviteiten is een hiërarchierelatie met één procedurecomponent niet automatisch een relatie met de volledige activiteit; daarom zijn die kinderen niet automatisch toegevoegd.
+
+## Contacten en afspraken
+
+| Bronconcept | SNOMED CT | ZA | Beperking |
+| --- | --- | --- | --- |
+| `first-outpatient-visit` | `105251000146109` — First consultation with outpatient | `190060` — Eerste polikliniekbezoek | `relatedto`; hoofdstuk 11.1 noemt een eerste polibezoek maar definieert geen declaratie of consultdetails. DHD `68316`. |
+| `postoperative-surgical-check`, `postoperative-followup` | `93881000146109` — Follow-up consultation with outpatient | `190013` — Herhaal-polikliniekbezoek | `relatedto`; de bron specificeert niet voor elke controle een herhaal-polikliniekconsult. DHD `68303`. |
+| `ercp-intake`, `casemanager-phone-followup` | `448337001` — Telemedicine consultation with patient | — | `relatedto`; intake kan telefonisch zijn, het casemanagergesprek is niet noodzakelijk een consult. ZA `190162` voor een belconsult ter vervanging van een herhaal-polikliniekbezoek is niet toegevoegd: dit blijkt niet uit de bron. DHD `68314`. |
+| `dietitian-consult` | — | `192990` — Individuele zitting diëtetiek (per kwartier) | `relatedto`; de bron bepaalt noch een individuele zitting noch de declaratie-eenheid. DHD `67141`. |
+| `postoperative-hospital-stay` | `32485007` — Hospital admission | `190021` — Klinische opname | `relatedto`; opname is niet hetzelfde als het volledige verblijf. DHD `68307`. |
+| `regional-mdt-review` | `384682003` — Multidisciplinary care conference | `190005` — Multidisciplinair overleg | `wider`; geen afzonderlijke patiënt-Encounter verondersteld. DHD `68300`. |
+
+De details van DHD-verrichtingconcepten en ZA-afleidingen zijn op 2026-12-03 geraadpleegd met peildatum 2026-12-03; de relevante consult- en MDO-concepten vermelden onder meer Heelkunde `0303`, Inwendige geneeskunde `0313` en MDL `0318` als basisspecialismen. Het diëtetiekconcept vermeldt geen specialisme; geen specialisme is verzonnen. De concepten en genoemde ZA-afleidingen waren actief; de afleidingen meldden `authorized=false`, waarvan de betekenis niet gedocumenteerd is. Voor de kandidaat-telefooncode, MDO en opname bevestigde tx.fhir.org R4 `$lookup` op 2026-12-03 de internationale SNOMED-versie `20260701`; de Nederlandse uitbreidingscodes voor polikliniekbezoeken waren daar niet beschikbaar en komen uit DHD, zonder aangeleverde editieversie.
+
+De lokale [contacttypen](ValueSet-pancreas-contacttypen.json) en [afspraakdiensten](ValueSet-pancreas-afspraakdiensten.json) beschrijven kandidaatconcepten, geen patiëntgebonden resources. De [Encounter-typecodes](ValueSet-pancreas-standaardcodes-encounter.json) bevatten naast de eerder gemapte verwante codes op verzoek ook HL7 ActCode `AMB`, `IMP` en `VR`. Die codes zijn afzonderlijk opgenomen als [Encounter-klassen](ValueSet-pancreas-encounter-classes.json), en op verzoek als kandidaten voor [Appointment.appointmentType](ValueSet-pancreas-standaardcodes-appointmenttype.json). `AMB` betekent ambulant (waaronder poliklinisch), `IMP` een klinische opname met overnachting en `VR` een virtueel contact. De velden hebben verschillende betekenis: bepaal afspraakstijl, geplande setting en feitelijke contactklasse afzonderlijk; kopieer codes niet automatisch. De code `VR` is alleen relevant als het telefonische contact of de geplande setting lokaal als virtueel wordt geregistreerd.
+
+De door de gebruiker genoemde ValueSet-URI `http://hl7.org/fhir/ValueSet/v3-ActEncounterCode` werd door tx.fhir.org R4 niet herkend. De actuele HL7-ValueSet-canonical is `http://terminology.hl7.org/ValueSet/v3-ActEncounterCode` (ValueSet-versie `3.0.0`); de bijbehorende `Coding.system` is `http://terminology.hl7.org/CodeSystem/v3-ActCode` (CodeSystem-versie `11.0.0`). Deze canonicals en de codes zijn op 2026-12-03 gecontroleerd via tx.fhir.org R4 `ValueSet/$expand` en `CodeSystem/$lookup`. De oude ValueSet-URI is niet als CodeSystem-URI gebruikt. In FHIR R4 heeft `Appointment.appointmentType` een **preferred**, geen verplichte, binding met `http://terminology.hl7.org/ValueSet/v2-0276` voor de afspraakstijl. ActEncounterCode betreft normaal een contactklasse; gebruik in het afspraaktype is een expliciete lokale keuze die beoordeling op interoperabiliteit en de toepasselijke profielen vereist.
+
+De [Appointment-servicetypes](ValueSet-pancreas-standaardcodes-appointment.json) hergebruiken naast contact- en MDO-codes de verrichtingsinventaris; zij zijn uitsluitend kandidaten, omdat een code voor een uitgevoerde procedure of declarabele activiteit niet vanzelf een geschikt `Appointment.serviceType` is. De bron bepaalt niet bij elk onderzoek of iedere behandeling of een afzonderlijke afspraak nodig is. Die set codeert geen `Appointment.appointmentType` of afspraakstatus. Voor onder andere alternatieve drainage, systeemtherapieplanning, chirurgische beoordeling en symptoomzorg zijn nog geen specifieke afspraakservicetypes gemapt.
 
 ## Bronnen en reproduceerbaarheid
 
