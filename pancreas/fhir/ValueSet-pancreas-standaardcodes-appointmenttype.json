@@ -12,7 +12,13 @@
   "description": "Op verzoek opgenomen ActEncounterCode-kandidaten AMB, IMP en VR voor de geplande zorgsetting in Appointment.appointmentType. Deze codes beschrijven normaal de klasse van een Encounter, niet de afspraakstijl. FHIR R4 heeft voor Appointment.appointmentType een preferred binding met HL7 v2-0276; gebruik van ActCode vereist een expliciete lokale afspraak en review. Een geplande setting bewijst geen daadwerkelijk contact en is niet automatisch gelijk aan Encounter.class.",
   "compose": {
     "include": [{
-      "valueSet": ["http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"]
+      "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+      "version": "11.0.0",
+      "concept": [
+        {"code": "AMB", "display": "ambulatory"},
+        {"code": "IMP", "display": "inpatient encounter"},
+        {"code": "VR", "display": "virtual"}
+      ]
     }]
   }
 }

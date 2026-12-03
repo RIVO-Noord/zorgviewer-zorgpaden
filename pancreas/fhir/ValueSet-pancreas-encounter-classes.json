@@ -9,7 +9,7 @@
   "experimental": true,
   "date": "2026-12-03",
   "publisher": "Oncologienetwerk Groningen-Drenthe en Oncologienetwerk Friesland",
-  "description": "Kandidaten voor Encounter.class: ambulant bij een daadwerkelijk poliklinisch contact, klinisch bij opname en virtueel wanneer het telefonische contact lokaal als Encounter wordt geregistreerd. Op verzoek ook hergebruikt als kandidaatcodes voor Encounter.type en Appointment.appointmentType; die velden hebben een andere betekenis en moeten afzonderlijk worden beoordeeld. De bron bepaalt niet de klasse van elk contact.",
+  "description": "Kandidaten voor Encounter.class: ambulant bij een daadwerkelijk poliklinisch contact, klinisch bij opname en virtueel wanneer het telefonische contact lokaal als Encounter wordt geregistreerd. Op verzoek zijn deze codes ook opgenomen als kandidaatcodes voor Encounter.type en Appointment.appointmentType; die velden hebben een andere betekenis en moeten afzonderlijk worden beoordeeld. De bron bepaalt niet de klasse van elk contact.",
   "compose": {
     "include": [{
       "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",

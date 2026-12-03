@@ -31,7 +31,13 @@
         ]
       },
       {
-        "valueSet": ["http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"]
+        "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+        "version": "11.0.0",
+        "concept": [
+          {"code": "AMB", "display": "ambulatory"},
+          {"code": "IMP", "display": "inpatient encounter"},
+          {"code": "VR", "display": "virtual"}
+        ]
       }
     ]
   }
