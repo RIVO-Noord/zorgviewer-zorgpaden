@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-encounter-classes",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes",
+  "id": "pancreas-encounter-class",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-class",
   "version": "0.1.0",
-  "name": "PancreasEncounterClasses",
+  "name": "PancreasEncounterClass",
   "title": "Kandidaatklassen voor contacten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

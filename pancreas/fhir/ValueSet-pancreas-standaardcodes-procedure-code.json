@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-procedure",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure",
+  "id": "pancreas-standaardcodes-procedure-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesProcedure",
+  "name": "PancreasStandaardcodesProcedureCode",
   "title": "Standaardcodes voor Procedure uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,
@@ -14,12 +14,12 @@
     "include": [
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-diagnostisch"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code-diagnostisch"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-therapeutisch"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code-therapeutisch"
         ]
       }
     ]

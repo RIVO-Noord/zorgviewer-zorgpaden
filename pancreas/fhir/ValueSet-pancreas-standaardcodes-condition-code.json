@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-condition",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition",
+  "id": "pancreas-standaardcodes-condition-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition-code",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesCondition",
+  "name": "PancreasStandaardcodesConditionCode",
   "title": "Standaardcodes voor Condition uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

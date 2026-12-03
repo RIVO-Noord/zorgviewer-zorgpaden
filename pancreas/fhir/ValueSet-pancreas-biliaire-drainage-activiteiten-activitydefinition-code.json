@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-biliaire-drainage-activiteiten",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-biliaire-drainage-activiteiten",
+  "id": "pancreas-biliaire-drainage-activiteiten-activitydefinition-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-biliaire-drainage-activiteiten-activitydefinition-code",
   "version": "0.1.0",
-  "name": "PancreasBiliaireDrainageActiviteiten",
+  "name": "PancreasBiliaireDrainageActiviteitenActivityDefinitionCode",
   "title": "Biliaire drainageactiviteiten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

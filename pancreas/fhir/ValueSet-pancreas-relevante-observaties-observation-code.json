@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-relevante-observaties",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-relevante-observaties",
+  "id": "pancreas-relevante-observaties-observation-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-relevante-observaties-observation-code",
   "version": "0.1.0",
-  "name": "PancreasRelevanteObservaties",
+  "name": "PancreasRelevanteObservatiesObservationCode",
   "title": "Relevante observatieconcepten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

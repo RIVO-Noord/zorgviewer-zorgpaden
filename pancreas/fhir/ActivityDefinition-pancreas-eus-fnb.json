@@ -31,7 +31,7 @@
   "relatedArtifact": [
     {
       "type": "depends-on",
-      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten|0.1.0",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten-activitydefinition-code|0.1.0",
       "display": "Diagnostische activiteiten uit het pancreaszorgpad"
     },
     {

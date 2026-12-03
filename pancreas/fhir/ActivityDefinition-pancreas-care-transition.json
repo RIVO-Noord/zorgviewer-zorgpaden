@@ -31,7 +31,7 @@
   "relatedArtifact": [
     {
       "type": "depends-on",
-      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-en-nazorg-activiteiten|0.1.0",
+      "resource": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-nazorg-activiteiten-activitydefinition-code|0.1.0",
       "display": "Behandelings- en nazorgactiviteiten uit het pancreaszorgpad"
     },
     {

@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-afspraakdiensten",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-afspraakdiensten",
+  "id": "pancreas-afspraakdiensten-appointment-servicetype",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-afspraakdiensten-appointment-servicetype",
   "version": "0.1.0",
-  "name": "PancreasAfspraakdiensten",
+  "name": "PancreasAfspraakdienstenAppointmentServiceType",
   "title": "Lokale planbare diensten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

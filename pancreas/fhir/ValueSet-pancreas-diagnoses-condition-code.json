@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-diagnoses",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnoses",
+  "id": "pancreas-diagnoses-condition-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnoses-condition-code",
   "version": "0.1.0",
-  "name": "PancreasDiagnoses",
+  "name": "PancreasDiagnosesConditionCode",
   "title": "Diagnoses en ziekteclassificaties uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

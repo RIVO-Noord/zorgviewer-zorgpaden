@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-behandeling-en-nazorg-activiteiten",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-en-nazorg-activiteiten",
+  "id": "pancreas-behandeling-nazorg-activiteiten-activitydefinition-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-behandeling-nazorg-activiteiten-activitydefinition-code",
   "version": "0.1.0",
-  "name": "PancreasBehandelingEnNazorgActiviteiten",
+  "name": "PancreasBehandelingNazorgActiviteitenActivityDefinitionCode",
   "title": "Behandelings- en nazorgactiviteiten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

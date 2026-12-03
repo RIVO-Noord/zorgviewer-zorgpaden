@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-procedure-diagnostisch",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-diagnostisch",
+  "id": "pancreas-standaardcodes-procedure-code-diagnostisch",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code-diagnostisch",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesProcedureDiagnostisch",
+  "name": "PancreasStandaardcodesProcedureCodeDiagnostisch",
   "title": "Standaardcodes voor diagnostische verrichtingen uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

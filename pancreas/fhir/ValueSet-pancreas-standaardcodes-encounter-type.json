@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-encounter",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter",
+  "id": "pancreas-standaardcodes-encounter-type",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter-type",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesEncounter",
+  "name": "PancreasStandaardcodesEncounterType",
   "title": "Kandidaatcodes voor Encounter.type uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

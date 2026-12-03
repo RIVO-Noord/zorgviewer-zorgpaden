@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-procedure-therapeutisch",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-therapeutisch",
+  "id": "pancreas-standaardcodes-procedure-code-therapeutisch",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code-therapeutisch",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesProcedureTherapeutisch",
+  "name": "PancreasStandaardcodesProcedureCodeTherapeutisch",
   "title": "Standaardcodes voor therapeutische verrichtingen uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

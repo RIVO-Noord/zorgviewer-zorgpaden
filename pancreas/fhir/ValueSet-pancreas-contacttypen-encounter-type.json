@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-contacttypen",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-contacttypen",
+  "id": "pancreas-contacttypen-encounter-type",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-contacttypen-encounter-type",
   "version": "0.1.0",
-  "name": "PancreasContacttypen",
+  "name": "PancreasContacttypenEncounterType",
   "title": "Lokale contacttypen uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

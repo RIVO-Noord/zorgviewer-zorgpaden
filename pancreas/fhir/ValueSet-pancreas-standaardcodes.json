@@ -14,37 +14,37 @@
     "include": [
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-condition-code"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-procedure-code"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-observation"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-observation-code"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-encounter-type"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-classes"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-encounter-class"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment-servicetype"
         ]
       },
       {
         "valueSet": [
-          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointmenttype"
+          "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment-appointmenttype"
         ]
       }
     ]

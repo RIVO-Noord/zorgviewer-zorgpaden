@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-diagnostische-activiteiten",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten",
+  "id": "pancreas-diagnostische-activiteiten-activitydefinition-code",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-diagnostische-activiteiten-activitydefinition-code",
   "version": "0.1.0",
-  "name": "PancreasDiagnostischeActiviteiten",
+  "name": "PancreasDiagnostischeActiviteitenActivityDefinitionCode",
   "title": "Diagnostische activiteiten uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,

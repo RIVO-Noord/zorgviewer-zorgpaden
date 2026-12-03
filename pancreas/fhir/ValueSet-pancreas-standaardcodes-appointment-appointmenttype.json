@@ -1,9 +1,9 @@
 {
   "resourceType": "ValueSet",
-  "id": "pancreas-standaardcodes-appointmenttype",
-  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointmenttype",
+  "id": "pancreas-standaardcodes-appointment-appointmenttype",
+  "url": "http://rivo-noord.nl/fhir/ValueSet/pancreas-standaardcodes-appointment-appointmenttype",
   "version": "0.1.0",
-  "name": "PancreasStandaardcodesAppointmentType",
+  "name": "PancreasStandaardcodesAppointmentAppointmentType",
   "title": "Kandidaatcodes voor Appointment.appointmentType uit het pancreaszorgpad",
   "status": "draft",
   "experimental": true,
